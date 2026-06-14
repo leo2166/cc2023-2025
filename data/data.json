@@ -1,0 +1,17 @@
+{
+    "personal_activo": {
+        "clausulas_clave": [
+            {
+                "id": 32,
+                "titulo": "Aumento General",
+                "descripcion": "Extraer texto relevante aquí..."
+            }
+        ]
+    },
+    "anexo_c": {
+        "beneficios": []
+    },
+    "anexo_d": {
+        "beneficios": []
+    }
+}
