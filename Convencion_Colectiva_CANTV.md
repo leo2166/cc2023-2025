@@ -4828,965 +4828,819 @@ MÓDULO IX ANEXOS
 154  
  
 ANEXO “A” 
-ESCALA SALARIAL Y LISTA ALFABÉTICA DE CLASES DE CARGO 
- 
-Artículo Nº 1 
-OBJETO 
-Este documento tiene por objeto fijar la escala salarial de cada cargo, para ello  se agrupan 
-los cargos en clases y se establecen niveles de remuneración,  correspondientes a cada 
-clase de cargo. 
- 
-Artículo Nº 2 
-ESCALA SALARIAL Y LISTA ALFABETICA DE CLASES DE CARGO 
-Se establece la escala salarial, expresada en cantidades mensuales y ordenada  por niveles 
-de remuneración. Dichos niveles se aplicarán al personal de acuerdo con su respectiva 
-clase de cargo. Por otra parte, se establece la lista  alfabética de clases de cargos con sus 
-correspondientes códigos de identificación y niveles de remuneración. 
- 
-Artículo Nº 3 
-MODIFICACIONES 
-Para modificar el nivel de remuneración de cualquiera de los cargos identificados en el 
-presente anexo, la Empresa y la Federación constituirán una  Comisión Bipartita para tales 
-fines, cuando así se requiera. 
- 
-Asimismo, la referida Comisión Bipartita, en un lapso que no excederá de ciento  ochenta 
-(180) días siguientes a la homologación de la presente convención  colectiva, evaluará las 
-descripciones de aquellos cargos técnicos no previstos en la Lista Alfabética de este anexo, 
-a los fines de determinar su posible incorporación a la misma. 
- 
-Artículo Nº 4 
-SALARIO ESCALA 
-Todo trabajador o trabajadora al ingresar a la Empresa, devengará el mínimo de la escala de 
-salario del cargo correspondiente, según el nivel de remuneración  establecido en la escala 
-salarial dispuesta en este anexo. 
- 
-La partes acuerdan que el nivel inicial (nivel I) de la Escala Salarial será igual al Salario 
-Mínimo Nacional y que el nivel  II estará un veinte por ciento (20%) por encima del nivel I de 
-la escala. La referida escala será actualizada cada vez que sea decretado un incremento del 
-salario mínimo.   
 
-## PÁGINA 155
+ESCALA SALARIAL
 
- 
-155  
- 
-ESCALA SALARIAL 
- 
-N° Nivel Cargos Salario 
-Propuesto 
-1 I Entrenante 476,00 
-2 II  Ayudante de Chofer 571,20 
-3 III 
-Mensajero Motorizado-  Conductor  - 
-Chofer Integral - Auxiliar de Cocina II - 
-Ayudante de Chofer  II -Auxiliar de 
-Cocina 
-597,72 
-4 IV Administrador de Soporte 626,89 
-5 V Cablista GGTO -*Asistente 
-Administrativo GGMC 658,75 
-6 VI 
-Asistente de Servicios Internos - Auxiliar 
-Integral en Telecomunicaciones -  
-Operador de Servicios de Información 
-704,38 
-7 VII Asistente de Almacén 750,01 
-8 VIII Técnico en Telecomunicaciones I - 
-Técnico Integral de Redes I GGTO 795,63 
-9 IX 
-Técnico en Telecomunicaciones II - 
-Ejecutivos Atención al Cliente - 
-Representante de Servicios al Cliente I - 
-Ejecutivo de Telec Públicas Merc Mas - 
-Ejecutivo Gestión de Riesgo y Cobranza 
-- Operador de Centros de Servicios II - 
-Secretario Administrativo I - Promotor 
-Comunitario I - Técnico Integral 
-Automotriz 
-841,26 
-10 X 
-Técnico en Telecomunicaciones III - 
-Representante de Servicios al Cliente II - 
-Operador Tráfico Larga Distancia - 
-Secretario Administrativo II 
-886,89 
-11 XI 
-Técnico en Telecomunicaciones IV / 
-Conmutacion / Red de Acceso / 
-Tranasmisiòn - Representante Servicios 
-al Cliente III 
-932,52 
-12 XII Técnico Avanzado - Técnico Integral en 
-Telefonía Compartida 978,15 
-13 XIII Técnico en Sistemas 
-Telecomunicaciones 1.023,77 
++------+--------+---------------------------------------------------------+-----------------+
+| N°   | Nivel  | Cargos                                                  | Salario Mensual |
++======+========+=========================================================+=================+
+| 1    | I      | Entrenante                                              | 476,00          |
++------+--------+---------------------------------------------------------+-----------------+
+| 2    | II     | Ayudante de Chofer                                      | 571,20          |
++------+--------+---------------------------------------------------------+-----------------+
+| 3    | III    | Mensajero Motorizado - Conductor - Chofer Integral -    | 597,72          |
+|      |        | Auxiliar de Cocina II - Ayudante de Chofer II -         |                 |
+|      |        | Auxiliar de Cocina                                      |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 4    | IV     | Administrador de Soporte                                | 626,89          |
++------+--------+---------------------------------------------------------+-----------------+
+| 5    | V      | Cablista GGTO - Asistente Administrativo GGMC           | 658,75          |
++------+--------+---------------------------------------------------------+-----------------+
+| 6    | VI     | Asistente de Servicios Internos - Auxiliar Integral en  | 704,38          |
+|      |        | Telecomunicaciones - Operador de Servicios de           |                 |
+|      |        | Información                                             |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 7    | VII    | Asistente de Almacén                                    | 750,01          |
++------+--------+---------------------------------------------------------+-----------------+
+| 8    | VIII   | Técnico en Telecomunicaciones I - Técnico Integral de   | 795,63          |
+|      |        | Redes I GGTO                                            |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 9    | IX     | Técnico en Telecomunicaciones II - Ejecutivos Atención  | 841,26          |
+|      |        | al Cliente - Representante de Servicios al Cliente I -  |                 |
+|      |        | Ejecutivo de Telec Públicas Merc Mas - Ejecutivo        |                 |
+|      |        | Gestión de Riesgo y Cobranza - Operador de Centros de   |                 |
+|      |        | Servicios II - Secretario Administrativo I - Promotor   |                 |
+|      |        | Comunitario I - Técnico Integral Automotriz             |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 10   | X      | Técnico en Telecomunicaciones III - Representante de    | 886,89          |
+|      |        | Servicios al Cliente II - Operador Tráfico Larga        |                 |
+|      |        | Distancia - Secretario Administrativo II                |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 11   | XI     | Técnico en Telecomunicaciones IV / Conmutación / Red de | 932,52          |
+|      |        | Acceso / Transmisión - Representante Servicios al       |                 |
+|      |        | Cliente III                                             |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 12   | XII    | Técnico Avanzado - Técnico Integral en Telefonía        | 978,15          |
+|      |        | Compartida                                              |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 13   | XIII   | Técnico en Sistemas Telecomunicaciones                  | 1.023,77        |
++------+--------+---------------------------------------------------------+-----------------+
+| 14   | XIV    | Técnico Especialista de Telecom GGTO - Técnico          | 1.066,85        |
+|      |        | Especialista Telef. Pública GGTO                        |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 15   | XV     | Analistas - Ingeniero de Sistemas de Energía I -        | 1.112,50        |
+|      |        | Técnico Especialista - Técnico Implementación Red de    |                 |
+|      |        | Acceso - Técnico Operario Línea SMT - Promotor          |                 |
+|      |        | Comunitario II                                          |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 16   | XVI    | Especialistas - Abogados - Ingenieros - Promotor        | 1.160,88        |
+|      |        | Comunitario III - Técnico Especialista Línea SMT        |                 |
++------+--------+---------------------------------------------------------+-----------------+
+| 17   | XVII   | Consultor - Abogado II                                  | 1.212,19        |
++------+--------+---------------------------------------------------------+-----------------+
+| 18   | XVIII  | Consultor II - Abogado III - Instructores               | 1.266,55        |
++------+--------+---------------------------------------------------------+-----------------+
 
-## PÁGINA 156
 
- 
-156  
-14 XIV 
-Técnico Especialista de Telecom GGTO 
-- Técnico Especialista Telef. Pública 
-GGTO 
-1.066,85 
-15 XV 
-Analistas - Ingeniero de Sistemas de 
-Energía I - Técnico Especialista - 
-Técnico Implementación Red de Acceso 
-- Técnico Operario Línea SMT - 
-Promotor Comunitario II 
-1.112,50 
-16 XVI 
-Especialistas - Abogados - Ingenieros  - 
-Promotor Comunitario III - Técnico 
-Especialista Línea SMT 
-1.160,88 
-17 XVII Consultor - Abogado II 1.212,19 
-18 XVIII Consultor II - Abogado III - Instructores 1.266,55 
- 
-LISTA ALFABÉTICA DE CLASES DE CARGOS 
- 
-Nº Posiciones  Posición Genérica 
-1 Abogado de Potestad Investigativa Abogado II 
-2 Abogado Determinación  Responsabilidades Abogado II 
-3 Abogado I Abogado I 
-4 Abogado II Abogado II 
-5 Abogado III Abogado III 
-6 Abogado Laboral I Abogado I 
-7 Abogado Laboral II Abogado II 
-8 Abogado Laboral III Abogado III 
-9 Administrador de Soporte Administrador Soporte 
-10 Administrador de Soporte Operac. Reg. Administrador Soporte 
-11 Administrador Soporte CCT Administrador Soporte 
-12 Analista Administración de Formación Analista 
-13 Analista Administración de Personal Analista 
-14 Analista Administración y Gestión Analista 
-15 Analista Alianzas Estratégicas Inst Púb Analista 
-16 Analista Apoyo Téc. a la Oper Merc Mas Analista 
-17 Analista Aseg. Calidad Ingresos Inst Púb Analista 
-18 Analista Asegur. de la Calidad Merc Mas Analista 
-19 Analista Atenc Integ Presencial Merc Mas Analista 
-20 Analista Atención al Personal y Jubilado Analista 
-21 Analista Atención al Usuario Formación Analista 
-22 Analista Cal. Vida Part. Trab. Vol. Analista 
-23 Analista Control de Archivo Analista 
-24 Analista Crédito y Cobranzas Oper Telec Analista 
+LISTA ALFABÉTICA DE CLASES DE CARGOS
 
-## PÁGINA 157
++-------+------------------------------------------------------+-------------------------------------+
+| Nº    | Posición (Nombre Específico)                         | Posición Genérica                   |
++=======+======================================================+=====================================+
+| 1     | Abogado de Potestad Investigativa                    | Abogado II                          |
+| 2     | Abogado Determinación  Responsabilidades             | Abogado II                          |
+| 3     | Abogado I                                            | Abogado I                           |
+| 4     | Abogado II                                           | Abogado II                          |
+| 5     | Abogado III                                          | Abogado III                         |
+| 6     | Abogado Laboral I                                    | Abogado I                           |
+| 7     | Abogado Laboral II                                   | Abogado II                          |
+| 8     | Abogado Laboral III                                  | Abogado III                         |
+| 9     | Administrador de Soporte                             | Administrador Soporte               |
+| 10    | Administrador de Soporte Operac. Reg.                | Administrador Soporte               |
+| 11    | Administrador Soporte CCT                            | Administrador Soporte               |
+| 12    | Analista Administración de Formación                 | Analista                            |
+| 13    | Analista Administración de Personal                  | Analista                            |
+| 14    | Analista Administración y Gestión                    | Analista                            |
+| 15    | Analista Alianzas Estratégicas Inst Púb              | Analista                            |
+| 16    | Analista Apoyo Téc. a la Oper Merc Mas               | Analista                            |
+| 17    | Analista Aseg. Calidad Ingresos Inst Púb             | Analista                            |
+| 18    | Analista Asegur. de la Calidad Merc Mas              | Analista                            |
+| 19    | Analista Atenc Integ Presencial Merc Mas             | Analista                            |
+| 20    | Analista Atención al Personal y Jubilado             | Analista                            |
+| 21    | Analista Atención al Usuario Formación               | Analista                            |
+| 22    | Analista Cal. Vida Part. Trab. Vol.                  | Analista                            |
+| 23    | Analista Control de Archivo                          | Analista                            |
+| 24    | Analista Crédito y Cobranzas Oper Telec              | Analista                            |
+| 25    | Analista de Administración GGTO                      | Analista                            |
+| 26    | Analista de Apoyo y Traslado                         | Analista                            |
+| 27    | Analista de Atención al Personal y Jub               | Analista                            |
+| 28    | Analista de Audiovisuales                            | Analista                            |
+| 29    | Analista de Capt.y Sel. Talento Hum                  | Analista                            |
+| 30    | Analista de Centro de Soporte Integral               | Analista                            |
+| 31    | Analista de Centros de Servicios                     | Analista                            |
+| 32    | Analista de Certif.de Proc.Seguridad                 | Analista                            |
+| 33    | Analista de Cobran. y Reclamos Inst Púb              | Analista                            |
+| 34    | Analista de Compensación y Beneficios                | Analista                            |
+| 35    | Analista de Comunicaciones                           | Analista                            |
+| 36    | Analista de Conciliación Oper Telec                  | Analista                            |
+| 37    | Analista de Construcción                             | Analista                            |
+| 38    | Analista de Contenido Digital                        | Analista                            |
+| 39    | Analista de Energía y Climatización                  | Analista                            |
+| 40    | Analista de Entren. Comercial Merc Mas               | Analista                            |
+| 41    | Analista de Eventos                                  | Analista                            |
+| 42    | Analista de Gestión Administrativa                   | Analista                            |
+| 43    | Analista de Gestión de Infor. Merc Mas               | Analista                            |
+| 44    | Analista de Gestión Humana                           | Analista                            |
+| 45    | Analista de Gestión TIC                              | Analista                            |
+| 46    | Analista de Gestión y Control                        | Analista                            |
+| 47    | Analista de Infraestructura                          | Analista                            |
+| 48    | Analista de Ingeniería y Proyectos                   | Analista                            |
+| 49    | Analista de Ingreso del Talento Humano               | Analista                            |
+| 50    | Analista de Logística Comercial Merc Mas             | Analista                            |
+| 51    | Analista de Logística de Formación                   | Analista                            |
+| 52    | Analista de Materiales                               | Analista                            |
+| 53    | Analista de Medios Audiovisuales                     | Analista                            |
+| 54    | Analista de Medios Electrónicos                      | Analista                            |
+| 55    | Analista de Mercadeo Merc Mas                        | Analista                            |
+| 56    | Analista de Movim y Desarrollo del T                 | Analista                            |
+| 57    | Analista de Operaciones de Redes                     | Analista                            |
+| 58    | Analista de Operaciones TI                           | Analista                            |
+| 59    | Analista de Planificación y Control                  | Analista                            |
+| 60    | Analista de Portales de Gestión GGTO                 | Analista                            |
+| 61    | Analista de Procesos y Calidad Inst Priv             | Analista                            |
+| 62    | Analista de Procura                                  | Analista                            |
+| 63    | Analista de Promocion Institucional                  | Analista                            |
+| 64    | Analista de Recaudación                              | Analista                            |
+| 65    | Analista de Redes Sociales                           | Analista                            |
+| 66    | Analista de Reportes Externos                        | Analista                            |
+| 67    | Analista de Seguimiento y Control                    | Analista                            |
+| 68    | Analista de Servicios de Salud                       | Analista                            |
+| 69    | Analista de Servicios Merc Mas                       | Analista                            |
+| 70    | Analista de Sistemas de Información                  | Analista                            |
+| 71    | Analista de Soporte Administrativo GGTO              | Analista                            |
+| 72    | Analista de Soporte Tecnológico de Form              | Analista                            |
+| 73    | Analista de Tesorería                                | Analista                            |
+| 74    | Analista de Ventas Inst Priv                         | Analista                            |
+| 75    | Analista Gest Admini. Serv Mas Merc Mas              | Analista                            |
+| 76    | Analista Gest Atenc al Usuario Merc Mas              | Analista                            |
+| 77    | Analista Gestión Administrativa                      | Analista                            |
+| 78    | Analista Gestión Calidad y Procesos GGTO             | Analista                            |
+| 79    | Analista Gestión de Servicios Inst Púb               | Analista                            |
+| 80    | Analista Gestión de Servicios TV                     | Analista                            |
+| 81    | Analista Gestión Operativa                           | Analista                            |
+| 82    | Analista Gestión Operativa GGTO                      | Analista                            |
+| 83    | Analista Ingeniería Construcción Redes               | Analista                            |
+| 84    | Analista Integral de Gestión Hum. Reg.               | Analista                            |
+| 85    | Analista Integral Sistema Satelital                  | Analista                            |
+| 86    | Analista Legal                                       | Analista                            |
+| 87    | Analista Oper. Téc. Serv. Oper Telec                 | Analista                            |
+| 88    | Analista Pagos a Proveedores                         | Analista                            |
+| 89    | Analista Planif y Ctrol Infraestruct                 | Analista                            |
+| 90    | Analista Planif. Presp y Ctrol Gest.                 | Analista                            |
+| 91    | Analista Produc Serv y Soluc. Merc Mas               | Analista                            |
+| 92    | Analista Promoción Institucional                     | Analista                            |
+| 93    | Analista Proyect de Adec y Uso de Es                 | Analista                            |
+| 94    | Analista Registro de Proveedores                     | Analista                            |
+| 95    | Analista Relaciones Institucionales                  | Analista                            |
+| 96    | Analista Seguimiento a la Gestión                    | Analista                            |
+| 97    | Analista Seguimiento Operacional Flota               | Analista                            |
+| 98    | Analista Seguridad de la Operación y Ser             | Analista                            |
+| 99    | Analista Seguridad Física                            | Analista                            |
+| 100   | Analista Seguridad Tecnológica                       | Analista                            |
+| 101   | Analista Servicios Electrónicos                      | Analista                            |
+| 102   | Analista Soporte Gestión Comer Merc Mas              | Analista                            |
+| 103   | Analista Usuarios Inter. Oper Telec                  | Analista                            |
+| 104   | Arquitecto de Soluciones                             | Arquitecto                          |
+| 105   | Asistente Administrativo GGMC                        | Asistente                           |
+| 106   | Asistente de Almacén                                 | Asistente                           |
+| 107   | Asistente de Servicios Internos                      | Asistente                           |
+| 108   | Auditor Integral I                                   | Auditor                             |
+| 109   | Auditor Integral II Auditor                          | II                                  |
+| 110   | Auxiliar de Cocina                                   | Auxiliar                            |
+| 111   | Auxiliar Integral en Telecomunicaciones              | Auxiliar                            |
+| 112   | Ayudante de Chofer                                   | Ayudante                            |
+| 113   | Cablista Cablista                                    |                                     |
+| 114   | Cablista GGTO                                        | Cablista                            |
+| 115   | Chofer Integral                                      | Chofer                              |
+| 116   | Conductor                                            | Conductor                           |
+| 117   | Cons Des. Prod. e Intelig. Oper Telec                | Consultor                           |
+| 118   | Consultor Acompañamiento Comunal Región              | Consultor                           |
+| 119   | Consultor Activac y Aprovisionam GGS                 | Consultor                           |
+| 120   | Consultor Activac y Aprovisionam II GGS              | Consultor II                        |
+| 121   | Consultor Actuarial II                               | Consultor II                        |
+| 122   | Consultor Administración de Contratos                | Consultor                           |
+| 123   | Consultor Administración de Contratos II             | Consultor II                        |
+| 124   | Consultor Administración de Personal                 | Consultor                           |
+| 125   | Consultor Administración de Personal II              | Consultor II                        |
+| 126   | Consultor Admón de Platafor Integ GGS                | Consultor                           |
+| 127   | Consultor Admón de Platafor Integ II GGS             | Consultor II                        |
+| 128   | Consultor Admón. Redes de Transporte                 | Consultor                           |
+| 129   | Consultor Admón. Redes de Transporte II              | Consultor II                        |
+| 130   | Consultor Admon.Ctrol.Canales Inst Priv              | Consultor                           |
+| 131   | Consultor Adquis de Contenidos Merc Corp             | Consultor                           |
+| 132   | Consultor Alianzas Estratégicas Inst Púb             | Consultor                           |
+| 133   | Consultor Análisis Económ. y del Entorno             | Consultor                           |
+| 134   | Consultor Análisis Económ.y del EntornII             | Consultor II                        |
+| 135   | Consultor Análisis y Est. Inst. Públicas             | Consultor                           |
+| 136   | Consultor Aplic. de Desempeño GGS                    | Consultor                           |
+| 137   | Consultor Aplic. de Desempeño II GGS                 | Consultor II                        |
+| 138   | Consultor Aplicaciones de Datos GGS                  | Consultor                           |
+| 139   | Consultor Aplicaciones de Datos II GGS               | Consultor II                        |
+| 140   | Consultor Aplicaciones de Voz GGS                    | Consultor                           |
+| 141   | Consultor Aplicaciones de Voz II GGS                 | Consultor II                        |
+| 142   | Consultor Apoyo Téc. a la Oper Merc Mas              | Consultor                           |
+| 143   | Consultor Asegur. de Cal.                            | Consultor                           |
+| 144   | Consultor Aten Integ Presencial Merc Mas             | Consultor                           |
+| 145   | Consultor Atención al Accionista II                  | Consultor II                        |
+| 146   | Consultor Atención al Usuario Formación              | Consultor                           |
+| 147   | Consultor Atención Usuario Formación II              | Consultor II                        |
+| 148   | Consultor Cal. Vida Part. Trab. Vol                  | Consultor                           |
+| 149   | Consultor Catastro e Información Red Acc             | Consultor                           |
+| 150   | Consultor Centro de Soporte Integral                 | Consultor                           |
+| 151   | Consultor Centro de Soporte Integral II              | Consultor II                        |
+| 152   | Consultor Centro Ope de la Red                       | Consultor                           |
+| 153   | Consultor Centro Ope de la Red II                    | Consultor II                        |
+| 154   | Consultor Centro Oper. Última Milla                  | Consultor                           |
+| 155   | Consultor Centro Oper. Última Milla GGTO             | Consultor                           |
+| 156   | Consultor Centro Oper. Última Milla II               | Consultor II                        |
+| 157   | Consultor Compensación y Beneficios                  | Consultor                           |
+| 158   | Consultor Compensación y Beneficios II               | Consultor II                        |
+| 159   | Consultor Comun Unificadas TI GGS                    | Consultor                           |
+| 160   | Consultor Comun Unificadas TI II GGS                 | Consultor II                        |
+| 161   | Consultor Comunic. y Public. Inst Priv               | Consultor                           |
+| 162   | Consultor Comunicaciones Inst. Públicas              | Consultor                           |
+| 163   | Consultor Contrat Gestión Pago Serv.S                | Consultor                           |
+| 164   | Consultor Control de Calidad Inst Priv               | Consultor                           |
+| 165   | Consultor Control de Seguridad                       | Consultor                           |
+| 166   | Consultor Costos y Desemp Económico GGTO             | Consultor                           |
+| 167   | Consultor Ctro Oper.Última Milla II                  | Consultor II                        |
+| 168   | Consultor Ctro Oper.Última Milla II GGTO             | Consultor II                        |
+| 169   | Consultor Ctrol y Gestión Oper Telec                 | Consultor                           |
+| 170   | Consultor Cuerpo Combatiente                         | Consultor                           |
+| 171   | Consultor Cuerpo Combatiente II                      | Consultor II                        |
+| 172   | Consultor de  Ingreso del Talento Humano             | Consultor                           |
+| 173   | Consultor de Administración de Contratos             | Consultor                           |
+| 174   | Consultor de Admón. y Ppto. Merc Corp                | Consultor                           |
+| 175   | Consultor de Análisis y Seg. Estratégico             | Consultor                           |
+| 176   | Consultor de Aplicaciones Empre. GGS                 | Consultor                           |
+| 177   | Consultor de Aplicaciones Empre. II GGS              | Consultor II                        |
+| 178   | Consultor de Apoyo y Traslado                        | Consultor                           |
+| 179   | Consultor de Asuntos Regulatorios                    | Consultor                           |
+| 180   | Consultor de Asuntos Regulatorios II                 | Consultor II                        |
+| 181   | Consultor de Aten. al Personal y Jub II              | Consultor II                        |
+| 182   | Consultor de Atención al Personal y Jub              | Consultor                           |
+| 183   | Consultor de Audiovisuales                           | Consultor                           |
+| 184   | Consultor de Bienes                                  | Consultor                           |
+| 185   | Consultor de Calidad                                 | Consultor                           |
+| 186   | Consultor de Canales Merc Corp                       | Consultor                           |
+| 187   | Consultor de Capt.y Sel. Talento Hum                 | Consultor                           |
+| 188   | Consultor de Certif.de Proc.Seguridad                | Consultor                           |
+| 189   | Consultor de Certif.de Proc.Seguridad II             | Consultor II                        |
+| 190   | Consultor de Ciclo de Ingresos GGS                   | Consultor                           |
+| 191   | Consultor de Ciclo de Ingresos II GGS                | Consultor II                        |
+| 192   | Consultor de Comunicaciones                          | Consultor                           |
+| 193   | Consultor de Construcción                            | Consultor                           |
+| 194   | Consultor de Contabilidad                            | Consultor                           |
+| 195   | Consultor de Contenido Digital                       | Consultor                           |
+| 196   | Consultor de Contraloria II                          | Consultor II                        |
+| 197   | Consultor de Costos                                  | Consultor                           |
+| 198   | Consultor de Costos II                               | Consultor II                        |
+| 199   | Consultor de Ctrol de Gestión Inst Púb               | Consultor                           |
+| 200   | Consultor de Desarrollo Organizacional               | Consultor                           |
+| 201   | Consultor de Desarrollo Talento Humano               | Consultor                           |
+| 202   | Consultor de Doc de Soluc TI GGS                     | Consultor                           |
+| 203   | Consultor de Doc de Soluc TI II GGS                  | Consultor II                        |
+| 204   | Consultor de Energía y Climatización                 | Consultor                           |
+| 205   | Consultor de Energía y Climatización II              | Consultor II                        |
+| 206   | Consultor de Eventos                                 | Consultor                           |
+| 207   | Consultor de Factibilidades                          | Consultor                           |
+| 208   | Consultor de Facturación GGS                         | Consultor                           |
+| 209   | Consultor de Facturación II GGS                      | Consultor II                        |
+| 210   | Consultor de Filiales Oper Telec                     | Consultor                           |
+| 211   | Consultor de Finanzas I                              | Consultor                           |
+| 212   | Consultor de Finanzas II                             | Consultor II                        |
+| 213   | Consultor de Flota Región                            | Consultor                           |
+| 214   | Consultor de Gestión Administrativa                  | Consultor                           |
+| 215   | Consultor de Gestión de Infor. Merc Mas              | Consultor                           |
+| 216   | Consultor de Gestión Humana                          | Consultor                           |
+| 217   | Consultor de Gestión Humana II                       | Consultor II                        |
+| 218   | Consultor de Gestión Interna                         | Consultor                           |
+| 219   | Consultor de Gestion Interna II                      | Consultor II                        |
+| 220   | Consultor de Gestión Requerim. TI GGS                | Consultor                           |
+| 221   | Consultor de Gestión Requerim. TI II GGS             | Consultor II                        |
+| 222   | Consultor de Gestión y Control                       | Consultor                           |
+| 223   | Consultor de Importaciones                           | Consultor                           |
+| 224   | Consultor de Impuestos                               | Consultor                           |
+| 225   | Consultor de Impuestos II                            | Consultor II                        |
+| 226   | Consultor de Infraestructura                         | Consultor                           |
+| 227   | Consultor de Ing. de Proyectos y Constr              | Consultor                           |
+| 228   | Consultor de Ing.de Proyectos y Const II             | Consultor II                        |
+| 229   | Consultor de Ingeniería y Proyectos                  | Consultor                           |
+| 230   | Consultor de Ingreso del Talento Humano              | Consultor                           |
+| 231   | Consultor de Ingreso del Talento Humano              | Consultor                           |
+| 232   | Consultor de Ingreso Talento Humano II               | Consultor II                        |
+| 233   | Consultor de Inspección de Integral II               | Consultor II                        |
+| 234   | Consultor de Inspección Integral                     | Consultor                           |
+| 235   | Consultor de Inspección Integral II                  | Consultor II                        |
+| 236   | Consultor de Inversión de Capital                    | Consultor                           |
+| 237   | Consultor de Inversión de Capital II                 | Consultor II                        |
+| 238   | Consultor de Materiales y Equipos                    | Consultor                           |
+| 239   | Consultor de Mercadeo Emp e Inst Priv                | Consultor                           |
+| 240   | Consultor de Mercadeo Merc Mas                       | Consultor                           |
+| 241   | Consultor de Métodos Cuantitativos                   | Consultor                           |
+| 242   | Consultor de Métodos Cuantitativos II                | Consultor II                        |
+| 243   | Consultor de Movim y Desarrollo del T Hu             | Consultor                           |
+| 244   | Consultor de Nómina                                  | Consultor                           |
+| 245   | Consultor de Nómina II                               | Consultor II                        |
+| 246   | Consultor de Operación Satelital                     | Consultor                           |
+| 247   | Consultor de Operación Satelital II                  | Consultor II                        |
+| 248   | Consultor de Operaciones de Redes                    | Consultor                           |
+| 249   | Consultor de Operaciones de Redes II                 | Consultor II                        |
+| 250   | Consultor de Operaciones y Servicios II              | Consultor II                        |
+| 251   | Consultor de Organización y Procesos                 | Consultor                           |
+| 252   | Consultor de Organización y Procesos II              | Consultor II                        |
+| 253   | Consultor de Pase a Gestión GGS                      | Consultor                           |
+| 254   | Consultor de Pase a Producción                       | Consultor                           |
+| 255   | Consultor de Planif de Gestión TI II GGS             | Consultor II                        |
+| 256   | Consultor de Planif y Formul. Ppto II                | Consultor II                        |
+| 257   | Consultor de Planif y Formul. Ppto.                  | Consultor                           |
+| 258   | Consultor de Planif. Ctrol de Proyectos              | Consultor                           |
+| 259   | Consultor de Planif. Ctrol.y Seguimiento             | Consultor                           |
+| 260   | Consultor de Planif. y Ppto Inst Púb                 | Consultor                           |
+| 261   | Consultor de Planif. y Ppto Merc Mas                 | Consultor                           |
+| 262   | Consultor de Planificación                           | Consultor                           |
+| 263   | Consultor de Planificación de Formación              | Consultor                           |
+| 264   | Consultor de Planificación Financiera                | Consultor                           |
+| 265   | Consultor de Planificación Financiera II             | Consultor II                        |
+| 266   | Consultor de Planificación Formación II              | Consultor II                        |
+| 267   | Consultor de Planificación Inst Priv                 | Consultor                           |
+| 268   | Consultor de Planificación Inst. Privada             | Consultor                           |
+| 269   | Consultor de Planificación y Control                 | Consultor                           |
+| 270   | Consultor de Planificación y Control                 | Consultor                           |
+| 271   | Consultor de Planificación y Control II              | Consultor II                        |
+| 272   | Consultor de Políticas Financieras                   | Consultor                           |
+| 273   | Consultor de Políticas Financieras II                | Consultor II                        |
+| 274   | Consultor de Portales de Gestión GGS                 | Consultor                           |
+| 275   | Consultor de Portales de Gestión II GGS              | Consultor II                        |
+| 276   | Consultor de Precios Justos                          | Consultor                           |
+| 277   | Consultor de Procura                                 | Consultor                           |
+| 278   | Consultor de Productos Inst Priv                     | Consultor                           |
+| 279   | Consultor de Productos Merc Corp                     | Consultor                           |
+| 280   | Consultor de Programas Especiales                    | Consultor                           |
+| 281   | Consultor de Proyección Fiscal                       | Consultor                           |
+| 282   | Consultor de Proyección Fiscal II                    | Consultor II                        |
+| 283   | Consultor de Proyectos                               | Consultor                           |
+| 284   | Consultor de Proyectos GGS                           | Consultor                           |
+| 285   | Consultor de Proyectos II                            | Consultor II                        |
+| 286   | Consultor de Proyectos II GGS                        | Consultor II                        |
+| 287   | Consultor de Pruebas Integrales GGS                  | Consultor                           |
+| 288   | Consultor de Pruebas Integrales II GGS               | Consultor II                        |
+| 289   | Consultor de Recaudación Inst Púb                    | Consultor                           |
+| 290   | Consultor de Relaciones con la Comunidad             | Consultor                           |
+| 291   | Consultor de Relaciones Institucionales              | Consultor                           |
+| 292   | Consultor de Reportes Externos II                    | Consultor II                        |
+| 293   | Consultor de Reportes Financieros                    | Consultor                           |
+| 294   | Consultor de Reportes Financieros II                 | Consultor II                        |
+| 295   | Consultor de Reportes Internos II                    | Consultor II                        |
+| 296   | Consultor de Salud Integral                          | Consultor                           |
+| 297   | Consultor de Sector Inst. Públicas                   | Consultor                           |
+| 298   | Consultor de Seguimiento                             | Consultor                           |
+| 299   | Consultor de Seguimiento a la Gestión                | Consultor                           |
+| 300   | Consultor de Seguimiento II                          | Consultor II                        |
+| 301   | Consultor de Seguimiento y Control                   | Consultor                           |
+| 302   | Consultor de Seguimiento y Control GGTO              | Consultor                           |
+| 303   | Consultor de Seguimiento y Control II                | Consultor II                        |
+| 304   | Consultor de Seguridad Fisica                        | Consultor                           |
+| 305   | Consultor de Seguridad Ind.Hig.yAmb                  | Consultor                           |
+| 306   | Consultor de Seguridad Ind.Hig.yAmb II               | Consultor II                        |
+| 307   | Consultor de Servicios de Salud                      | Consultor                           |
+| 308   | Consultor de Servicios de Salud II                   | Consultor II                        |
+| 309   | Consultor de Servicios de Voz Oper Telec             | Consultor                           |
+| 310   | Consultor de Servicios Electrónicos                  | Consultor                           |
+| 311   | Consultor de Servicios Electrónicos II               | Consultor II                        |
+| 312   | Consultor de Servicios Especiales                    | Consultor                           |
+| 313   | Consultor de Servicios Especiales II                 | Consultor II                        |
+| 314   | Consultor de Servicios Internos                      | Consultor                           |
+| 315   | Consultor de Servicios Senior Inst Púb               | Consultor                           |
+| 316   | Consultor de Servicios y Soluc Inst Púb              | Consultor                           |
+| 317   | Consultor de Servicios y Soluciones II               | Consultor II                        |
+| 318   | Consultor de Soporte de Conmutación                  | Consultor                           |
+| 319   | Consultor de Soporte de Conmutación II               | Consultor II                        |
+| 320   | Consultor de Soporte IP                              | Consultor                           |
+| 321   | Consultor de Soporte IP II                           | Consultor II                        |
+| 322   | Consultor de Tecnologías de Infor II GGS             | Consultor II                        |
+| 323   | Consultor de Tecnologías de Inform GGS               | Consultor                           |
+| 324   | Consultor de Telefonía Privada II                    | Consultor II                        |
+| 325   | Consultor de Tesorería                               | Consultor                           |
+| 326   | Consultor de Tesorería II                            | Consultor II                        |
+| 327   | Consultor de Usuarios Nac. Oper Telec                | Consultor                           |
+| 328   | Consultor de Ventas I Inst Priv                      | Consultor                           |
+| 329   | Consultor de Ventas II Inst Priv                     | Consultor II                        |
+| 330   | Consultor de Ventas Inst Privadas                    | Consultor                           |
+| 331   | Consultor Des.Produc Intelig Oper Telec              | Consultor                           |
+| 332   | Consultor Desar. de Productos Merc Mas               | Consultor                           |
+| 333   | Consultor Desarrollo Negocios Productos              | Consultor                           |
+| 334   | Consultor Desarrollo Organizacional                  | Consultor                           |
+| 335   | Consultor Desarrollo Talento Humano II               | Consultor II                        |
+| 336   | Consultor Desarrollo Trans Financ II GGS             | Consultor II                        |
+| 337   | Consultor Desarrollo Transac Financ GGS              | Consultor                           |
+| 338   | Consultor Desemp Operativo Laboral GGTO              | Consultor                           |
+| 339   | Consultor Enlaces Satelitales                        | Consultor                           |
+| 340   | Consultor Enlaces Satelitales II                     | Consultor II                        |
+| 341   | Consultor Estabilización de Aplic II GGS             | Consultor II                        |
+| 342   | Consultor Estabilización de Aplic. GGS               | Consultor                           |
+| 343   | Consultor Eventos Patrocinios Merc Corp              | Consultor                           |
+| 344   | Consultor Facturación TI GGS                         | Consultor                           |
+| 345   | Consultor Facturación TI II GGS                      | Consultor II                        |
+| 346   | Consultor Gest Admini. Serv Mas Merc Mas             | Consultor                           |
+| 347   | Consultor Gest Atenc al Usuario Merc Mas             | Consultor                           |
+| 348   | Consultor Gest. Calidad y Procesos                   | Consultor                           |
+| 349   | Consultor Gest. Calidad y Procesos II                | Consultor II                        |
+| 350   | Consultor Gestión Administrativa                     | Consultor                           |
+| 351   | Consultor Gestión Calidad Procesos GGTO              | Consultor                           |
+| 352   | Consultor Gestión de Tráfico                         | Consultor                           |
+| 353   | Consultor Gestión de Tráfico II                      | Consultor II                        |
+| 354   | Consultor Gestión del Conoc e Inv II GGS             | Consultor II                        |
+| 355   | Consultor Gestión del Conoc e Inves GGS              | Consultor                           |
+| 356   | Consultor Gestión Interinst. de Seg.                 | Consultor                           |
+| 357   | Consultor Gestión Operativa GGTO                     | Consultor                           |
+| 358   | Consultor Gestión y Articulación Regiona             | Consultor                           |
+| 359   | Consultor Gestión y Cntrol. Adm. GGTO                | Consultor                           |
+| 360   | Consultor Gestión y Cntrol. Adm. II                  | Consultor II                        |
+| 361   | Consultor Gestión y Cntrol. Adm. II GGTO             | Consultor II                        |
+| 362   | Consultor Gestión y Control                          | Consultor                           |
+| 363   | Consultor Gestion y Control Adm                      | Consultor                           |
+| 364   | Consultor Gestión y Control Admón                    | Consultor                           |
+| 365   | Consultor Gestión y Control Admón II                 | Consultor II                        |
+| 366   | Consultor Gestión y Control Admón.                   | Consultor                           |
+| 367   | Consultor Gestores en Línea II                       | Consultor II                        |
+| 368   | Consultor Ing y Construc Infra TI GGTO               | Consultor                           |
+| 369   | Consultor Ing. y Construc Infra TI                   | Consultor                           |
+| 370   | Consultor Ing. y Construc. Redes GGTO                | Consultor                           |
+| 371   | Consultor Ing.Const.SolucTVMultimedia                | Consultor                           |
+| 372   | Consultor Ingeniería Monitoreo y Ctrol               | Consultor                           |
+| 373   | Consultor Ingeniería y Contrucción Redes             | Consultor                           |
+| 374   | Consultor Int. Ctro. Aten. Pers.                     | Consultor                           |
+| 375   | Consultor Int. Ctro. Aten. Pers. Foráneo             | Consultor                           |
+| 376   | Consultor Integral de Gestión Hum.Reg                | Consultor                           |
+| 377   | Consultor Integridad Calidad Dat II GGS              | Consultor II                        |
+| 378   | Consultor Integridad Calidad Datos GGS               | Consultor                           |
+| 379   | Consultor Intelig Competitiva Merc Corp              | Consultor                           |
+| 380   | Consultor Inteligencia de Negocio GGS                | Consultor                           |
+| 381   | Consultor Inteligencia de Negocio II GGS             | Consultor II                        |
+| 382   | Consultor Interoperabilidad GGS                      | Consultor                           |
+| 383   | Consultor Interoperabilidad II GGS                   | Consultor II                        |
+| 384   | Consultor Invest Merc Nvos Neg Merc Corp             | Consultor                           |
+| 385   | Consultor Invest.Informática Forense II              | Consultor II                        |
+| 386   | Consultor Investigac.Informática Forense             | Consultor                           |
+| 387   | Consultor Investigaciones                            | Consultor                           |
+| 388   | Consultor Investigaciones II                         | Consultor II                        |
+| 389   | Consultor Medios Electrónicos                        | Consultor                           |
+| 390   | Consultor Mercadeo Emp e Inst Priv                   | Consultor                           |
+| 391   | Consultor Mét Cuant Bas de Dat Merc Corp             | Consultor                           |
+| 392   | Consultor Mtto Preventivo y Correctivo               | Consultor                           |
+| 393   | Consultor Normas, Análisis y Diseño                  | Consultor                           |
+| 394   | Consultor Ofic. Proyec. Estratég. II OPE             | Consultor II                        |
+| 395   | Consultor Ofic. Proyec. Estratégicos OPE             | Consultor                           |
+| 396   | Consultor Oficina de Proyectos                       | Consultor                           |
+| 397   | Consultor Ope Rede Especializada                     | Consultor                           |
+| 398   | Consultor Ope Rede Especializada II                  | Consultor II                        |
+| 399   | Consultor Ope TI Distribuidas                        | Consultor                           |
+| 400   | Consultor Ope TI Distribuidas II                     | Consultor II                        |
+| 401   | Consultor Oper.Téc. Serv. Oper Telec                 | Consultor                           |
+| 402   | Consultor Operac. de Medios Merc Corp                | Consultor                           |
+| 403   | Consultor Operac. TI Centralizada GGS                | Consultor                           |
+| 404   | Consultor Operac. TI Centralizada II GGS             | Consultor II                        |
+| 405   | Consultor Operac. TIC GGS                            | Consultor                           |
+| 406   | Consultor Operac. TIC II GGS                         | Consultor II                        |
+| 407   | Consultor Operaciones Centralizadas II               | Consultor II                        |
+| 408   | Consultor Operaciones TI                             | Consultor                           |
+| 409   | Consultor para el Desarrollo Comunal                 | Consultor                           |
+| 410   | Consultor Planif y Ctrol Infraestruct                | Consultor                           |
+| 411   | Consultor Planif. Adm. y Control Gestión             | Consultor                           |
+| 412   | Consultor Planif. Control de Proyectos               | Consultor                           |
+| 413   | Consultor Planif. Ctrol. Seguimiento II              | Consultor II                        |
+| 414   | Consultor Planif. Estratégica Ope.                   | Consultor                           |
+| 415   | Consultor Planif. Estratégica Ope. II                | Consultor II                        |
+| 416   | Consultor Planif. Logística de Mat.                  | Consultor                           |
+| 417   | Consultor Planif. Medios Merc Corp                   | Consultor                           |
+| 418   | Consultor Planif. Presp y Ctrol Gestión              | Consultor                           |
+| 419   | Consultor Planif. Serv Oper Telec                    | Consultor                           |
+| 420   | Consultor Planif. Serv. Cont. Inst Priv              | Consultor                           |
+| 421   | Consultor Planif. y Control Gestión Seg.             | Consultor                           |
+| 422   | Consultor Planif.Presp y Ctrol GestiónII             | Consultor II                        |
+| 423   | Consultor Planific.Estratégica y Operat.             | Consultor                           |
+| 424   | Consultor Planificación Arquitectura II              | Consultor II                        |
+| 425   | Consultor Planificación de Formación                 | Consultor                           |
+| 426   | Consultor Planificación de Infr. TI                  | Consultor                           |
+| 427   | Consultor Planificación de Infr. TI GGTO             | Consultor                           |
+| 428   | Consultor Planificación de Redes GGTO                | Consultor                           |
+| 429   | Consultor Planificación Inst Priv                    | Consultor                           |
+| 430   | Consultor Planificación y Arquitectura               | Consultor                           |
+| 431   | Consultor Precios Tarifas Inst. Públicas             | Consultor                           |
+| 432   | Consultor Prev. y Ctrl. LCFT                         | Consultor                           |
+| 433   | Consultor Preventa Operac TI II GGS                  | Consultor II                        |
+| 434   | Consultor Preventa Operaciones TI II GGS             | Consultor II                        |
+| 435   | Consultor Proceso Medición SeguimientoII             | Consultor II                        |
+| 436   | Consultor Procesos, Medición Seguimiento             | Consultor                           |
+| 437   | Consultor Produc Serv y Soluc. Merc Mas              | Consultor                           |
+| 438   | Consultor Progr. Contenidos Merc Corp                | Consultor                           |
+| 439   | Consultor Promoción Institucional                    | Consultor                           |
+| 440   | Consultor Provisión Serv Redes Telecom               | Consultor                           |
+| 441   | Consultor Provisión Serv Redes TelecomII             | Consultor II                        |
+| 442   | Consultor Proyect de Adec y Uso de Es                | Consultor                           |
+| 443   | Consultor Public e Imag Marca Merc Corp              | Consultor                           |
+| 444   | Consultor Recaudación TI II GGS                      | Consultor II                        |
+| 445   | Consultor Regional de Insumos                        | Consultor                           |
+| 446   | Consultor Registro de Proveedores                    | Consultor                           |
+| 447   | Consultor Riesgos y Seguros                          | Consultor                           |
+| 448   | Consultor Sala Situacional                           | Consultor                           |
+| 449   | Consultor Sala Situacional II                        | Consultor II                        |
+| 450   | Consultor Seg Portales y Escrit. GGS                 | Consultor                           |
+| 451   | Consultor Seg Portales y Escrit. II GGS              | Consultor II                        |
+| 452   | Consultor Seg. de la Operación y Serv II             | Consultor II                        |
+| 453   | Consultor Seg. de la Operación y Serv.               | Consultor                           |
+| 454   | Consultor Seg. Ind. Hig.Oc. y Amb.II                 | Consultor II                        |
+| 455   | Consultor Seg. Indust. Hig. Oc. y Amb.               | Consultor                           |
+| 456   | Consultor Seguim. Operacional de Flota               | Consultor                           |
+| 457   | Consultor Seguim.Control Gest.TI GGS                 | Consultor                           |
+| 458   | Consultor Seguim.Control Gest.TI II GGS              | Consultor II                        |
+| 459   | Consultor Seguimiento Admt Financiero                | Consultor                           |
+| 460   | Consultor Seguimiento Admt Financiero II             | Consultor II                        |
+| 461   | Consultor Seguimiento Ctrol Gestión                  | Consultor                           |
+| 462   | Consultor Seguimiento Ctrol Inversión                | Consultor                           |
+| 463   | Consultor Seguimiento y Control Gasto                | Consultor                           |
+| 464   | Consultor Seguridad Física                           | Consultor                           |
+| 465   | Consultor Seguridad Física II                        | Consultor II                        |
+| 466   | Consultor Seguridad Ind. Hig. y Amb.                 | Consultor                           |
+| 467   | Consultor Seguridad Ind. Hig. y Amb. II              | Consultor II                        |
+| 468   | Consultor Seguridad Tecnológica                      | Consultor                           |
+| 469   | Consultor Seguridad Tecnológica II                   | Consultor II                        |
+| 470   | Consultor Señal. Sincr. NGN Voz Inter II             | Consultor II                        |
+| 471   | Consultor Serv Roaming Inter Oper Telec              | Consultor                           |
+| 472   | Consultor Serv Soluc Operativas II                   | Consultor II                        |
+| 473   | Consultor Serv. y Soluc Operativas                   | Consultor                           |
+| 474   | Consultor Servicio de Farmacia                       | Consultor                           |
+| 475   | Consultor Servicio de Farmacia II                    | Consultor II                        |
+| 476   | Consultor Servicios de Datos Oper Telec              | Consultor                           |
+| 477   | Consultor Servicios Ing.Construcc.Redes              | Consultor                           |
+| 478   | Consultor Servicios Telecomunic. Exentas             | Consultor                           |
+| 479   | Consultor Servicios Vtas Inst Priv                   | Consultor                           |
+| 480   | Consultor Sop. Redes Nueva Generación                | Consultor                           |
+| 481   | Consultor Sop. Redes Nueva Generación II             | Consultor II                        |
+| 482   | Consultor Sopor Técn Amb Pruebas GGS                 | Consultor                           |
+| 483   | Consultor Sopor Técn Amb Pruebas II GGS              | Consultor II                        |
+| 484   | Consultor Soporte a las Redes                        | Consultor                           |
+| 485   | Consultor Soporte Administrativo  II                 | Consultor II                        |
+| 486   | Consultor Soporte de las Redes                       | Consultor                           |
+| 487   | Consultor Soporte de las Redes II                    | Consultor II                        |
+| 488   | Consultor Soporte de Proyectos                       | Consultor                           |
+| 489   | Consultor Soporte de Proyectos Merc Mas              | Consultor                           |
+| 490   | Consultor Transacciones Financ GGS                   | Consultor                           |
+| 491   | Consultor Transacciones Financ II GGS                | Consultor II                        |
+| 492   | Consultor TV Radios Serv Especiales                  | Consultor                           |
+| 493   | Consultor Usuarios Inter. Oper Telec                 | Consultor                           |
+| 494   | Consultor Ventas Hogares Merc Mas                    | Consultor                           |
+| 495   | Consultorde Movim y Desarrollo del THuII             | Consultor II                        |
+| 496   | Diseñador Gráfico                                    | Diseñador                           |
+| 497   | Ejecutivo de Telec Públicas Merc Mas                 | Ejecutivo                           |
+| 498   | Entrenante                                           | Entrenante                          |
+| 499   | Esp. Int. Ctro. Aten. Pers. Foráneo                  | Especialista                        |
+| 500   | Espec Prov Gest Serv Última Milla GGTO               | Especialista                        |
+| 501   | Espec. Des. Prod. e Intelig. Oper Telec              | Especialista                        |
+| 502   | Especialista  Flota Región                           | Especialista                        |
+| 503   | Especialista  Gestión y Control Adm                  | Especialista                        |
+| 504   | Especialista Adm Ctrol Canales Inst Priv             | Especialista                        |
+| 505   | Especialista Administración de Contratos             | Especialista                        |
+| 506   | Especialista Administración de Personal              | Especialista                        |
+| 507   | Especialista Administración Formación                | Especialista                        |
+| 508   | Especialista Análisis y Seg. Estratégico             | Especialista                        |
+| 509   | Especialista Apoyo Téc. Oper Merc Mas                | Especialista                        |
+| 510   | Especialista Aprovisionamiento Merc Mas              | Especialista                        |
+| 511   | Especialista Aseg. Calidad Ingr Inst Púb             | Especialista                        |
+| 512   | Especialista Asegur. de Calidad Merc Mas             | Especialista                        |
+| 513   | Especialista Aseguram Calidad e Ingresos             | Especialista                        |
+| 514   | Especialista Aseguramiento de la Calidad             | Especialista                        |
+| 515   | Especialista Asuntos Corporativos                    | Especialista                        |
+| 516   | Especialista Atenc Sopt 2do Niv Merc Mas             | Especialista                        |
+| 517   | Especialista Atención al Personal y Jub.             | Especialista                        |
+| 518   | Especialista Atención Comercial Merc Mas             | Especialista                        |
+| 519   | Especialista Atención Usuario Formación              | Especialista                        |
+| 520   | Especialista Cal. Vida Part. Trab. Vol.              | Especialista                        |
+| 521   | Especialista Catastro Infor. Red Acceso              | Especialista                        |
+| 522   | Especialista Centro Ctrol Telef Púb GGTO             | Especialista                        |
+| 523   | Especialista Centro de Soporte Integral              | Especialista                        |
+| 524   | Especialista Cert. de Procesos Seguridad             | Especialista                        |
+| 525   | Especialista Compensación y Beneficios               | Especialista                        |
+| 526   | Especialista Comunic y Public Inst Priv              | Especialista                        |
+| 527   | Especialista Contrat Gestión Pago Serv.S             | Especialista                        |
+| 528   | Especialista Control de Seguridad                    | Especialista                        |
+| 529   | Especialista Créd y Cobranzas Oper Telec             | Especialista                        |
+| 530   | Especialista Ctrol Ad. y Social Merc Mas             | Especialista                        |
+| 531   | Especialista Ctrol de Gestión Inst Púb               | Especialista                        |
+| 532   | Especialista Ctrol y Gestión Oper Telec              | Especialista                        |
+| 533   | Especialista Cuerpo Combatiente                      | Especialista                        |
+| 534   | Especialista de Almacén y Suministro                 | Especialista                        |
+| 535   | Especialista de Apoyo y Traslado                     | Especialista                        |
+| 536   | Especialista de Atención al Usuario                  | Especialista                        |
+| 537   | Especialista de Audiovisuales                        | Especialista                        |
+| 538   | Especialista de Bienes                               | Especialista                        |
+| 539   | Especialista de Calidad                              | Especialista                        |
+| 540   | Especialista de Canales Merc Mas                     | Especialista                        |
+| 541   | Especialista de Capt.y Sel. Talento Hum              | Especialista                        |
+| 542   | Especialista de Certif.de Proc.Seguridad             | Especialista                        |
+| 543   | Especialista de Comunicaciones                       | Especialista                        |
+| 544   | Especialista de Conciliación Oper Telec              | Especialista                        |
+| 545   | Especialista de Construcción                         | Especialista                        |
+| 546   | Especialista de Contabilidad                         | Especialista                        |
+| 547   | Especialista de Contenido Digital                    | Especialista                        |
+| 548   | Especialista de Control de Archivo                   | Especialista                        |
+| 549   | Especialista de Costos                               | Especialista                        |
+| 550   | Especialista de Desarrollo del Talento H             | Especialista                        |
+| 551   | Especialista de Energía y Climatización              | Especialista                        |
+| 552   | Especialista de Eventos                              | Especialista                        |
+| 553   | Especialista de Filiales Oper Telec                  | Especialista                        |
+| 554   | Especialista de Flota Región                         | Especialista                        |
+| 555   | Especialista de Gestión Administrativa               | Especialista                        |
+| 556   | Especialista de Gestión Humana                       | Especialista                        |
+| 557   | Especialista de Gestión Interna                      | Especialista                        |
+| 558   | Especialista de Gestión y Control                    | Especialista                        |
+| 559   | Especialista de Importaciones                        | Especialista                        |
+| 560   | Especialista de Infraestructura                      | Especialista                        |
+| 561   | Especialista de Ing. de Proyectos y Cons             | Especialista                        |
+| 562   | Especialista de Ingeniería y Proyectos               | Especialista                        |
+| 563   | Especialista de Ingreso del Talento Hum              | Especialista                        |
+| 564   | Especialista de Logística de Formación               | Especialista                        |
+| 565   | Especialista de Materiales                           | Especialista                        |
+| 566   | Especialista de Materiales y Equipos                 | Especialista                        |
+| 567   | Especialista de Mediación                            | Especialista                        |
+| 568   | Especialista de Mercadeo                             | Especialista                        |
+| 569   | Especialista de Mercadeo Merc Mas                    | Especialista                        |
+| 570   | Especialista de Métodos Cuantitativos                | Especialista                        |
+| 571   | Especialista de Movim y Desarrollo del T             | Especialista                        |
+| 572   | Especialista de Nómina                               | Especialista                        |
+| 573   | Especialista de Operación Mantenimiento              | Especialista                        |
+| 574   | Especialista de Operación Satelital                  | Especialista                        |
+| 575   | Especialista de Operaciones TI                       | Especialista                        |
+| 576   | Especialista de Organización y Procesos              | Especialista                        |
+| 577   | Especialista de Planif y Formul. Ppto.               | Especialista                        |
+| 578   | Especialista de Planif. Control                      | Especialista                        |
+| 579   | Especialista de Planif. y Ppto Inst Púb              | Especialista                        |
+| 580   | Especialista de Planif. y Ppto Merc Mas              | Especialista                        |
+| 581   | Especialista de Planificación                        | Especialista                        |
+| 582   | Especialista de Planificación Inst Priv              | Especialista                        |
+| 583   | Especialista de Planificacion y Arquitec             | Especialista                        |
+| 584   | Especialista de Planificación y Control              | Especialista                        |
+| 585   | Especialista de Precios Justos                       | Especialista                        |
+| 586   | Especialista de Procura                              | Especialista                        |
+| 587   | Especialista de Productos Inst Priv                  | Especialista                        |
+| 588   | Especialista de Proyectos                            | Especialista                        |
+| 589   | Especialista de Recaudación                          | Especialista                        |
+| 590   | Especialista de Relaciones con la Com                | Especialista                        |
+| 591   | Especialista de Seguimiento a la Gestión             | Especialista                        |
+| 592   | Especialista de Seguimiento y Control                | Especialista                        |
+| 593   | Especialista de Seguridad Ind.Hig.yAmb               | Especialista                        |
+| 594   | Especialista de Serv al Cliente Inst Púb             | Especialista                        |
+| 595   | Especialista de Servicios de Salud                   | Especialista                        |
+| 596   | Especialista de Servicios Especiales                 | Especialista                        |
+| 597   | Especialista de Servicios Internos                   | Especialista                        |
+| 598   | Especialista de Servicios Merc Mas                   | Especialista                        |
+| 599   | Especialista de Servicios Voz Oper Telec             | Especialista                        |
+| 600   | Especialista de Telecomunicaciones                   | Especialista                        |
+| 601   | Especialista de Telecomunicaciones GGTO              | Especialista                        |
+| 602   | Especialista de Telefonía Privada                    | Especialista                        |
+| 603   | Especialista de Tesorería                            | Especialista                        |
+| 604   | Especialista de Usuarios Nac. Oper Telec             | Especialista                        |
+| 605   | Especialista Desemp Oper Laboral GGTO                | Especialista                        |
+| 606   | Especialista DesempOperativo LaboralGGTO             | Especialista                        |
+| 607   | Especialista Diseño Prod.Elec. Inst Priv             | Especialista                        |
+| 608   | Especialista Enlaces Satelitales                     | Especialista                        |
+| 609   | Especialista Entren. Comercial Merc Mas              | Especialista                        |
+| 610   | Especialista Facturación de Operadores               | Especialista                        |
+| 611   | Especialista Flota Región                            | Especialista                        |
+| 612   | Especialista Gest Adm. Serv Mas Merc Mas             | Especialista                        |
+| 613   | Especialista Gest Atenc Usuario                      | Especialista                        |
+| 614   | Especialista Gest Atenc Usuario Merc Mas             | Especialista                        |
+| 615   | Especialista Gestión Administrativa                  | Especialista                        |
+| 616   | Especialista Gestión Calidad Proce GGTO              | Especialista                        |
+| 617   | Especialista Gestión de Infor. Merc Mas              | Especialista                        |
+| 618   | Especialista Gestión de Servicios TV                 | Especialista                        |
+| 619   | Especialista Gestión de Tráfico                      | Especialista                        |
+| 620   | Especialista Gestión Interinst. de Seg.              | Especialista                        |
+| 621   | Especialista Gestión Operativa                       | Especialista                        |
+| 622   | Especialista Gestión Operativa GGTO                  | Especialista                        |
+| 623   | Especialista Gestión y Cntrol. Adm. GGTO             | Especialista                        |
+| 624   | Especialista Gestión y Control Adm.                  | Especialista                        |
+| 625   | Especialista Ing. y Construc. Redes GGTO             | Especialista                        |
+| 626   | Especialista Ing. y Construcción Redes               | Especialista                        |
+| 627   | Especialista Ing.Const.SolucTVMultimedia             | Especialista                        |
+| 628   | Especialista Ingeniería Monitoreo yCtrol             | Especialista                        |
+| 629   | Especialista Integral de Gestión Hum.Reg             | Especialista                        |
+| 630   | Especialista Integral de Gestión Humana              | Especialista                        |
+| 631   | Especialista Internacional                           | Especialista                        |
+| 632   | Especialista Investig.Informática Foren.             | Especialista                        |
+| 633   | Especialista Investigaciones                         | Especialista                        |
+| 634   | Especialista Medios Electrónicos                     | Especialista                        |
+| 635   | Especialista Mercadeo Emp e Inst Priv                | Especialista                        |
+| 636   | Especialista Mtto Prevent. y Correctivo              | Especialista                        |
+| 637   | Especialista Normas, Análisis y Diseño               | Especialista                        |
+| 638   | Especialista Oficina de Proyectos                    | Especialista                        |
+| 639   | Especialista Oper Telecom Inter Merc Mas             | Especialista                        |
+| 640   | Especialista Oper Última Milla                       | Especialista                        |
+| 641   | Especialista Oper Última Milla GGTO                  | Especialista                        |
+| 642   | Especialista Oper.Téc. Serv. Oper Telec              | Especialista                        |
+| 643   | Especialista Operac y Mantto de Red                  | Especialista                        |
+| 644   | Especialista Operac y Mantto de Red GGTO             | Especialista                        |
+| 645   | Especialista Operaciones de Redes                    | Especialista                        |
+| 646   | Especialista Operaciones TI                          | Especialista                        |
+| 647   | Especialista Pagos a Proveedores                     | Especialista                        |
+| 648   | Especialista Pase a Producción GGTO                  | Especialista                        |
+| 649   | Especialista Planif y Ctrol Infraestruct             | Especialista                        |
+| 650   | Especialista Planif. Adm.Control Gestión             | Especialista                        |
+| 651   | Especialista Planif. Ctrol de Proyectos              | Especialista                        |
+| 652   | Especialista Planif. Logística de Mat.               | Especialista                        |
+| 653   | Especialista Planif. Presp y Ctrol Gest.             | Especialista                        |
+| 654   | Especialista Planif. Serv Oper Telec                 | Especialista                        |
+| 655   | Especialista Planif. y Control Gest.Seg.             | Especialista                        |
+| 656   | Especialista Planificación Arquitectura              | Especialista                        |
+| 657   | Especialista Prev. y Ctrl. LCFT                      | Especialista                        |
+| 658   | Especialista Prod Serv y Sol Merc Masivo             | Especialista                        |
+| 659   | Especialista Produc Serv y Sol Merc Mas              | Especialista                        |
+| 660   | Especialista Promoción Institucional                 | Especialista                        |
+| 661   | Especialista Provisión Redes Datos                   | Especialista                        |
+| 662   | Especialista Provisión Redes Datos GGTO              | Especialista                        |
+| 663   | Especialista Provisión Ser Redes Telecom             | Especialista                        |
+| 664   | Especialista Proy Aprovisionam Merc Mas              | Especialista                        |
+| 665   | Especialista Proyect de Adec y Uso de Es             | Especialista                        |
+| 666   | Especialista Red Inteligente                         | Especialista                        |
+| 667   | Especialista Registro de Proveedores                 | Especialista                        |
+| 668   | Especialista Relaciones Institucionales              | Especialista                        |
+| 669   | Especialista Riesg. y Cobranzas Merc Mas             | Especialista                        |
+| 670   | Especialista Riesgos y Seguro                        | Especialista                        |
+| 671   | Especialista Riesgos y Seguros                       | Especialista                        |
+| 672   | Especialista Sala Situacional                        | Especialista                        |
+| 673   | Especialista Seg. Indust. Hig. y Amb                 | Especialista                        |
+| 674   | Especialista Seg. Indust. Hig.Oc. y Amb.             | Especialista                        |
+| 675   | Especialista Seguim. Operacional Flota               | Especialista                        |
+| 676   | Especialista Seguimiento Ctrol Gestión               | Especialista                        |
+| 677   | Especialista Seguimiento Ctrol Inversión             | Especialista                        |
+| 678   | Especialista Seguimiento y Control Gasto             | Especialista                        |
+| 679   | Especialista Seguridad de la Oper. y Ser             | Especialista                        |
+| 680   | Especialista Seguridad Física                        | Especialista                        |
+| 681   | Especialista Seguridad Tecnológica                   | Especialista                        |
+| 682   | Especialista Serv. y Soluc Operativas                | Especialista                        |
+| 683   | Especialista Servi Soluciones Opera                  | Especialista                        |
+| 684   | Especialista Servic. Ing.Construcc.Redes             | Especialista                        |
+| 685   | Especialista Servicios de Turno Merc Mas             | Especialista                        |
+| 686   | Especialista Servicios Electrónicos                  | Especialista                        |
+| 687   | Especialista Servicios Especiales                    | Especialista                        |
+| 688   | Especialista Sistemas Información GGTO               | Especialista                        |
+| 689   | Especialista Soporte a las Redes GGTO                | Especialista                        |
+| 690   | Especialista Soporte de Proy. Merc Mas               | Especialista                        |
+| 691   | Especialista Soporte Tecnológico de Form             | Especialista                        |
+| 692   | Especialista Telecom. Avanzada GGTO                  | Especialista                        |
+| 693   | Especialista TV Radios Serv Espec                    | Especialista                        |
+| 694   | Especialista Usuarios Inter. Oper Telec              | Especialista                        |
+| 695   | Especilista Compensacion y Beneficio                 | Especialista                        |
+| 696   | Ingeniero de Soluciones                              | Ingeniero                           |
+| 697   | Ingeniero de Ventas Inst Púb                         | Ingeniero                           |
+| 698   | Inspector de Infraestructura                         | Inspector                           |
+| 699   | Instructor                                           | Instructor                          |
+| 700   | Mensajero Motorizado                                 | Mensajero                           |
+| 701   | Operador de Servicios de Información                 | Operador                            |
+| 702   | Operador de Servicios Internos                       | Operador                            |
+| 703   | Operador Tráfico Larga Distancia                     | Operador                            |
+| 704   | Promotor Comunitario I Promotor                      | I                                   |
+| 705   | Promotor Comunitario II Promotor                     | II                                  |
+| 706   | Promotor Comunitario III Promotor                    | III                                 |
+| 707   | Representante de Servicios al Cliente I Representante | I                                   |
+| 708   | Representante de Servicios al Cliente II Representante | II                                  |
+| 709   | Representante de Servicios al ClienteIII Representante | III                                 |
+| 710   | Secretario Administrativo I Secretario               | I                                   |
+| 711   | Secretario Administrativo II Secretario              | II                                  |
+| 712   | Técnico Automotriz                                   | Técnico                             |
+| 713   | Técnico Automotriz Especializado                     | Técnico                             |
+| 714   | Técnico Automotriz II                                | Técnico                             |
+| 715   | Técnico Avanzado en Conmutación                      | Técnico                             |
+| 716   | Técnico Avanzado en Energía                          | Técnico                             |
+| 717   | Técnico Avanzado en Transmisión                      | Técnico                             |
+| 718   | Técnico Avanzado Red de Acceso                       | Técnico                             |
+| 719   | Técnico de Servicios Electrónicos                    | Técnico                             |
+| 720   | Técnico en Sistemas Telecomunicaciones               | Técnico                             |
+| 721   | Técnico en Telecomunicaciones I                      | Técnico                             |
+| 722   | Técnico en Telecomunicaciones II                     | Técnico                             |
+| 723   | Técnico en Telecomunicaciones III                    | Técnico                             |
+| 724   | Técnico en Telecomunicaciones IV                     | Técnico                             |
+| 725   | Técnico Especialista                                 | Técnico                             |
+| 726   | Técnico Especialista de Infraestructura              | Técnico                             |
+| 727   | Técnico Especialista de Telecom                      | Técnico                             |
+| 728   | Técnico Especialista de Telecom GGTO                 | Técnico                             |
+| 729   | Técnico Especialista Telef. Pública GGTO             | Técnico                             |
+| 730   | Técnico Integral de Redes I                          | Técnico                             |
+| 731   | Técnico Integral de Redes I GGTO                     | Técnico                             |
+| 732   | Técnico Integral de Redes II                         | Técnico                             |
+| 733   | Técnico Integral de Redes II GGTO                    | Técnico                             |
+| 734   | Técnico Integral de Redes III                        | Técnico                             |
+| 735   | Técnico Integral de Redes III GGTO                   | Técnico                             |
+| 736   | Técnico Integral de Redes IV                         | Técnico                             |
+| 737   | Técnico Integral de Redes IV GGTO                    | Técnico                             |
+| 738   | Técnico Integral en Telefonía Compartida             | Técnico                             |
+| 739   | Técnico Integral Redes II GGTO                       | Técnico                             |
+| 740   | Técnico Telecomunicaciones Conmutación               | Técnico                             |
+| 741   | Técnico Telecomunicaciones Red de Acceso             | Técnico                             |
+| 742   | Técnico Telecomunicaciones Transmisión               | Técnico                             |
++-------+------------------------------------------------------+-------------------------------------+
 
- 
-157  
-25 Analista de Administración GGTO Analista 
-26 Analista de Apoyo y Traslado Analista 
-27 Analista de Atención al Personal y Jub Analista 
-28 Analista de Audiovisuales Analista 
-29 Analista de Capt.y Sel. Talento Hum Analista 
-30 Analista de Centro de Soporte Integral Analista 
-31 Analista de Centros de Servicios Analista 
-32 Analista de Certif.de Proc.Seguridad Analista 
-33 Analista de Cobran. y Reclamos Inst Púb Analista 
-34 Analista de Compensación y Beneficios Analista 
-35 Analista de Comunicaciones Analista 
-36 Analista de Conciliación Oper Telec Analista 
-37 Analista de Construcción Analista 
-38 Analista de Contenido Digital Analista 
-39 Analista de Energía y Climatización Analista 
-40 Analista de Entren. Comercial Merc Mas Analista 
-41 Analista de Eventos Analista 
-42 Analista de Gestión Administrativa Analista 
-43 Analista de Gestión de Infor. Merc Mas Analista 
-44 Analista de Gestión Humana Analista 
-45 Analista de Gestión TIC Analista 
-46 Analista de Gestión y Control Analista 
-47 Analista de Infraestructura Analista 
-48 Analista de Ingeniería y Proyectos Analista 
-49 Analista de Ingreso del Talento Humano Analista 
-50 Analista de Logística Comercial Merc Mas Analista 
-51 Analista de Logística de Formación Analista 
-52 Analista de Materiales Analista 
-53 Analista de Medios Audiovisuales Analista 
-54 Analista de Medios Electrónicos Analista 
-55 Analista de Mercadeo Merc Mas Analista 
-56 Analista de Movim y Desarrollo del T Analista 
-57 Analista de Operaciones de Redes Analista 
-58 Analista de Operaciones TI Analista 
-59 Analista de Planificación y Control Analista 
-60 Analista de Portales de Gestión GGTO Analista 
-61 Analista de Procesos y Calidad Inst Priv Analista 
-62 Analista de Procura Analista 
-63 Analista de Promocion Institucional Analista 
-64 Analista de Recaudación Analista 
-65 Analista de Redes Sociales Analista 
-66 Analista de Reportes Externos Analista 
-
-## PÁGINA 158
-
- 
-158  
-67 Analista de Seguimiento y Control Analista 
-68 Analista de Servicios de Salud Analista 
-69 Analista de Servicios Merc Mas Analista 
-70 Analista de Sistemas de Información Analista 
-71 Analista de Soporte Administrativo GGTO Analista 
-72 Analista de Soporte Tecnológico de Form Analista 
-73 Analista de Tesorería Analista 
-74 Analista de Ventas Inst Priv Analista 
-75 Analista Gest Admini. Serv Mas Merc Mas Analista 
-76 Analista Gest Atenc al Usuario Merc Mas Analista 
-77 Analista Gestión Administrativa Analista 
-78 Analista Gestión Calidad y Procesos GGTO Analista 
-79 Analista Gestión de Servicios Inst Púb Analista 
-80 Analista Gestión de Servicios TV Analista 
-81 Analista Gestión Operativa Analista 
-82 Analista Gestión Operativa GGTO Analista 
-83 Analista Ingeniería Construcción Redes Analista 
-84 Analista Integral de Gestión Hum. Reg. Analista 
-85 Analista Integral Sistema Satelital Analista 
-86 Analista Legal Analista 
-87 Analista Oper. Téc. Serv. Oper Telec Analista 
-88 Analista Pagos a Proveedores Analista 
-89 Analista Planif y Ctrol Infraestruct Analista 
-90 Analista Planif. Presp y Ctrol Gest. Analista 
-91 Analista Produc Serv y Soluc. Merc Mas Analista 
-92 Analista Promoción Institucional Analista 
-93 Analista Proyect de Adec y Uso de Es Analista 
-94 Analista Registro de Proveedores Analista 
-95 Analista Relaciones Institucionales Analista 
-96 Analista Seguimiento a la Gestión Analista 
-97 Analista Seguimiento Operacional Flota Analista 
-98 Analista Seguridad de la Operación y Ser Analista 
-99 Analista Seguridad Física Analista 
-100 Analista Seguridad Tecnológica Analista 
-101 Analista Servicios Electrónicos Analista 
-102 Analista Soporte Gestión Comer Merc Mas Analista 
-103 Analista Usuarios Inter. Oper Telec Analista 
-104 Arquitecto de Soluciones Arquitecto 
-105 Asistente Administrativo GGMC Asistente 
-106 Asistente de Almacén Asistente 
-107 Asistente de Servicios Internos Asistente 
-108 Auditor Integral I Auditor 
-
-## PÁGINA 159
-
- 
-159  
-109 Auditor Integral II Auditor II 
-110 Auxiliar de Cocina Auxiliar 
-111 Auxiliar Integral en Telecomunicaciones Auxiliar 
-112 Ayudante de Chofer Ayudante 
-113 Cablista Cablista 
-114 Cablista GGTO Cablista 
-115 Chofer Integral Chofer 
-116 Conductor Conductor 
-117 Cons Des. Prod. e Intelig. Oper Telec Consultor 
-118 Consultor Acompañamiento Comunal Región Consultor 
-119 Consultor Activac y Aprovisionam GGS Consultor 
-120 Consultor Activac y Aprovisionam II GGS Consultor II 
-121 Consultor Actuarial II Consultor II 
-122 Consultor Administración de Contratos Consultor 
-123 Consultor Administración de Contratos II Consultor II 
-124 Consultor Administración de Personal Consultor 
-125 Consultor Administración de Personal II Consultor II 
-126 Consultor Admón de Platafor Integ GGS Consultor 
-127 Consultor Admón de Platafor Integ II GGS Consultor II 
-128 Consultor Admón. Redes de Transporte Consultor 
-129 Consultor Admón. Redes de Transporte II Consultor II 
-130 Consultor Admon.Ctrol.Canales Inst Priv Consultor 
-131 Consultor Adquis de Contenidos Merc Corp Consultor 
-132 Consultor Alianzas Estratégicas Inst Púb Consultor 
-133 Consultor Análisis Económ. y del Entorno Consultor 
-134 Consultor Análisis Económ.y del EntornII Consultor II 
-135 Consultor Análisis y Est. Inst. Públicas Consultor 
-136 Consultor Aplic. de Desempeño GGS Consultor 
-137 Consultor Aplic. de Desempeño II GGS Consultor II 
-138 Consultor Aplicaciones de Datos GGS Consultor 
-139 Consultor Aplicaciones de Datos II GGS Consultor II 
-140 Consultor Aplicaciones de Voz GGS Consultor 
-141 Consultor Aplicaciones de Voz II GGS Consultor II 
-142 Consultor Apoyo Téc. a la Oper Merc Mas Consultor 
-143 Consultor Asegur. de Cal. Consultor 
-144 Consultor Aten Integ Presencial Merc Mas Consultor 
-145 Consultor Atención al Accionista II Consultor II 
-146 Consultor Atención al Usuario Formación Consultor 
-147 Consultor Atención Usuario Formación II Consultor II 
-148 Consultor Cal. Vida Part. Trab. Vol Consultor 
-149 Consultor Catastro e Información Red Acc Consultor 
-150 Consultor Centro de Soporte Integral Consultor 
-
-## PÁGINA 160
-
- 
-160  
-151 Consultor Centro de Soporte Integral II Consultor II 
-152 Consultor Centro Ope de la Red Consultor 
-153 Consultor Centro Ope de la Red II Consultor II 
-154 Consultor Centro Oper. Última Milla Consultor 
-155 Consultor Centro Oper. Última Milla GGTO Consultor 
-156 Consultor Centro Oper. Última Milla II Consultor II 
-157 Consultor Compensación y Beneficios Consultor 
-158 Consultor Compensación y Beneficios II Consultor II 
-159 Consultor Comun Unificadas TI GGS Consultor 
-160 Consultor Comun Unificadas TI II GGS Consultor II 
-161 Consultor Comunic. y Public. Inst Priv Consultor 
-162 Consultor Comunicaciones Inst. Públicas Consultor 
-163 Consultor Contrat Gestión Pago Serv.S Consultor 
-164 Consultor Control de Calidad Inst Priv Consultor 
-165 Consultor Control de Seguridad Consultor 
-166 Consultor Costos y Desemp Económico GGTO Consultor 
-167 Consultor Ctro Oper.Última Milla II Consultor II 
-168 Consultor Ctro Oper.Última Milla II GGTO Consultor II 
-169 Consultor Ctrol y Gestión Oper Telec Consultor 
-170 Consultor Cuerpo Combatiente Consultor 
-171 Consultor Cuerpo Combatiente II Consultor II 
-172 Consultor de  Ingreso del Talento Humano Consultor 
-173 Consultor de Administración de Contratos Consultor 
-174 Consultor de Admón. y Ppto. Merc Corp Consultor 
-175 Consultor de Análisis y Seg. Estratégico Consultor 
-176 Consultor de Aplicaciones Empre. GGS Consultor 
-177 Consultor de Aplicaciones Empre. II GGS Consultor II 
-178 Consultor de Apoyo y Traslado Consultor 
-179 Consultor de Asuntos Regulatorios Consultor 
-180 Consultor de Asuntos Regulatorios II Consultor II 
-181 Consultor de Aten. al Personal y Jub II Consultor II 
-182 Consultor de Atención al Personal y Jub Consultor 
-183 Consultor de Audiovisuales Consultor 
-184 Consultor de Bienes Consultor 
-185 Consultor de Calidad Consultor 
-186 Consultor de Canales Merc Corp Consultor 
-187 Consultor de Capt.y Sel. Talento Hum Consultor 
-188 Consultor de Certif.de Proc.Seguridad Consultor 
-189 Consultor de Certif.de Proc.Seguridad II Consultor II 
-190 Consultor de Ciclo de Ingresos GGS Consultor 
-191 Consultor de Ciclo de Ingresos II GGS Consultor II 
-192 Consultor de Comunicaciones Consultor 
-
-## PÁGINA 161
-
- 
-161  
-193 Consultor de Construcción Consultor 
-194 Consultor de Contabilidad Consultor 
-195 Consultor de Contenido Digital Consultor 
-196 Consultor de Contraloria II Consultor II 
-197 Consultor de Costos Consultor 
-198 Consultor de Costos II Consultor II 
-199 Consultor de Ctrol de Gestión Inst Púb Consultor 
-200 Consultor de Desarrollo Organizacional Consultor 
-201 Consultor de Desarrollo Talento Humano Consultor 
-202 Consultor de Doc de Soluc TI GGS Consultor 
-203 Consultor de Doc de Soluc TI II GGS Consultor II 
-204 Consultor de Energía y Climatización Consultor 
-205 Consultor de Energía y Climatización II Consultor II 
-206 Consultor de Eventos Consultor 
-207 Consultor de Factibilidades Consultor 
-208 Consultor de Facturación GGS Consultor 
-209 Consultor de Facturación II GGS Consultor II 
-210 Consultor de Filiales Oper Telec Consultor 
-211 Consultor de Finanzas I Consultor 
-212 Consultor de Finanzas II Consultor II 
-213 Consultor de Flota Región Consultor 
-214 Consultor de Gestión Administrativa Consultor 
-215 Consultor de Gestión de Infor. Merc Mas Consultor 
-216 Consultor de Gestión Humana Consultor 
-217 Consultor de Gestión Humana II Consultor II 
-218 Consultor de Gestión Interna Consultor 
-219 Consultor de Gestion Interna II Consultor II 
-220 Consultor de Gestión Requerim. TI GGS Consultor 
-221 Consultor de Gestión Requerim. TI II GGS Consultor II 
-222 Consultor de Gestión y Control Consultor 
-223 Consultor de Importaciones Consultor 
-224 Consultor de Impuestos Consultor 
-225 Consultor de Impuestos II Consultor II 
-226 Consultor de Infraestructura Consultor 
-227 Consultor de Ing. de Proyectos y Constr Consultor 
-228 Consultor de Ing.de Proyectos y Const II Consultor II 
-229 Consultor de Ingeniería y Proyectos Consultor 
-230 Consultor de Ingreso del Talento Humano Consultor 
-231 Consultor de Ingreso del Talento Humano Consultor 
-232 Consultor de Ingreso Talento Humano II Consultor II 
-233 Consultor de Inspección de Integral II Consultor II 
-234 Consultor de Inspección Integral Consultor 
-
-## PÁGINA 162
-
- 
-162  
-235 Consultor de Inspección Integral II Consultor II 
-236 Consultor de Inversión de Capital Consultor 
-237 Consultor de Inversión de Capital II Consultor II 
-238 Consultor de Materiales y Equipos Consultor 
-239 Consultor de Mercadeo Emp e Inst Priv Consultor 
-240 Consultor de Mercadeo Merc Mas Consultor 
-241 Consultor de Métodos Cuantitativos Consultor 
-242 Consultor de Métodos Cuantitativos II Consultor II 
-243 Consultor de Movim y Desarrollo del T Hu Consultor 
-244 Consultor de Nómina Consultor 
-245 Consultor de Nómina II Consultor II 
-246 Consultor de Operación Satelital Consultor 
-247 Consultor de Operación Satelital II Consultor II 
-248 Consultor de Operaciones de Redes Consultor 
-249 Consultor de Operaciones de Redes II Consultor II 
-250 Consultor de Operaciones y Servicios II Consultor II 
-251 Consultor de Organización y Procesos Consultor 
-252 Consultor de Organización y Procesos II Consultor II 
-253 Consultor de Pase a Gestión GGS Consultor 
-254 Consultor de Pase a Producción Consultor 
-255 Consultor de Planif de Gestión TI II GGS Consultor II 
-256 Consultor de Planif y Formul. Ppto II Consultor II 
-257 Consultor de Planif y Formul. Ppto. Consultor 
-258 Consultor de Planif. Ctrol de Proyectos Consultor 
-259 Consultor de Planif. Ctrol.y Seguimiento Consultor 
-260 Consultor de Planif. y Ppto Inst Púb Consultor 
-261 Consultor de Planif. y Ppto Merc Mas Consultor 
-262 Consultor de Planificación Consultor 
-263 Consultor de Planificación de Formación Consultor 
-264 Consultor de Planificación Financiera Consultor 
-265 Consultor de Planificación Financiera II Consultor II 
-266 Consultor de Planificación Formación II Consultor II 
-267 Consultor de Planificación Inst Priv Consultor 
-268 Consultor de Planificación Inst. Privada Consultor 
-269 Consultor de Planificación y Control Consultor 
-270 Consultor de Planificación y Control Consultor 
-271 Consultor de Planificación y Control II Consultor II 
-272 Consultor de Políticas Financieras Consultor 
-273 Consultor de Políticas Financieras II Consultor II 
-274 Consultor de Portales de Gestión GGS Consultor 
-275 Consultor de Portales de Gestión II GGS Consultor II 
-276 Consultor de Precios Justos Consultor 
-
-## PÁGINA 163
-
- 
-163  
-277 Consultor de Procura Consultor 
-278 Consultor de Productos Inst Priv Consultor 
-279 Consultor de Productos Merc Corp Consultor 
-280 Consultor de Programas Especiales Consultor 
-281 Consultor de Proyección Fiscal Consultor 
-282 Consultor de Proyección Fiscal II Consultor II 
-283 Consultor de Proyectos Consultor 
-284 Consultor de Proyectos GGS Consultor 
-285 Consultor de Proyectos II Consultor II 
-286 Consultor de Proyectos II GGS Consultor II 
-287 Consultor de Pruebas Integrales GGS Consultor 
-288 Consultor de Pruebas Integrales II GGS Consultor II 
-289 Consultor de Recaudación Inst Púb Consultor 
-290 Consultor de Relaciones con la Comunidad Consultor 
-291 Consultor de Relaciones Institucionales Consultor 
-292 Consultor de Reportes Externos II Consultor II 
-293 Consultor de Reportes Financieros Consultor 
-294 Consultor de Reportes Financieros II Consultor II 
-295 Consultor de Reportes Internos II Consultor II 
-296 Consultor de Salud Integral Consultor 
-297 Consultor de Sector Inst. Públicas Consultor 
-298 Consultor de Seguimiento Consultor 
-299 Consultor de Seguimiento a la Gestión Consultor 
-300 Consultor de Seguimiento II Consultor II 
-301 Consultor de Seguimiento y Control Consultor 
-302 Consultor de Seguimiento y Control GGTO Consultor 
-303 Consultor de Seguimiento y Control II Consultor II 
-304 Consultor de Seguridad Fisica Consultor 
-305 Consultor de Seguridad Ind.Hig.yAmb Consultor 
-306 Consultor de Seguridad Ind.Hig.yAmb II Consultor II 
-307 Consultor de Servicios de Salud Consultor 
-308 Consultor de Servicios de Salud II Consultor II 
-309 Consultor de Servicios de Voz Oper Telec Consultor 
-310 Consultor de Servicios Electrónicos Consultor 
-311 Consultor de Servicios Electrónicos II Consultor II 
-312 Consultor de Servicios Especiales Consultor 
-313 Consultor de Servicios Especiales II Consultor II 
-314 Consultor de Servicios Internos Consultor 
-315 Consultor de Servicios Senior Inst Púb Consultor 
-316 Consultor de Servicios y Soluc Inst Púb Consultor 
-317 Consultor de Servicios y Soluciones II Consultor II 
-318 Consultor de Soporte de Conmutación Consultor 
-
-## PÁGINA 164
-
- 
-164  
-319 Consultor de Soporte de Conmutación II Consultor II 
-320 Consultor de Soporte IP Consultor 
-321 Consultor de Soporte IP II Consultor II 
-322 Consultor de Tecnologías de Infor II GGS Consultor II 
-323 Consultor de Tecnologías de Inform GGS Consultor 
-324 Consultor de Telefonía Privada II Consultor II 
-325 Consultor de Tesorería Consultor 
-326 Consultor de Tesorería II Consultor II 
-327 Consultor de Usuarios Nac. Oper Telec Consultor 
-328 Consultor de Ventas I Inst Priv Consultor 
-329 Consultor de Ventas II Inst Priv Consultor II 
-330 Consultor de Ventas Inst Privadas Consultor 
-331 Consultor Des.Produc Intelig Oper Telec Consultor 
-332 Consultor Desar. de Productos Merc Mas Consultor 
-333 Consultor Desarrollo Negocios Productos Consultor 
-334 Consultor Desarrollo Organizacional Consultor 
-335 Consultor Desarrollo Talento Humano II Consultor II 
-336 Consultor Desarrollo Trans Financ II GGS Consultor II 
-337 Consultor Desarrollo Transac Financ GGS Consultor 
-338 Consultor Desemp Operativo Laboral GGTO Consultor 
-339 Consultor Enlaces Satelitales Consultor 
-340 Consultor Enlaces Satelitales II Consultor II 
-341 Consultor Estabilización de Aplic II GGS Consultor II 
-342 Consultor Estabilización de Aplic. GGS Consultor 
-343 Consultor Eventos Patrocinios Merc Corp Consultor 
-344 Consultor Facturación TI GGS Consultor 
-345 Consultor Facturación TI II GGS Consultor II 
-346 Consultor Gest Admini. Serv Mas Merc Mas Consultor 
-347 Consultor Gest Atenc al Usuario Merc Mas Consultor 
-348 Consultor Gest. Calidad y Procesos Consultor 
-349 Consultor Gest. Calidad y Procesos II Consultor II 
-350 Consultor Gestión Administrativa Consultor 
-351 Consultor Gestión Calidad Procesos GGTO Consultor 
-352 Consultor Gestión de Tráfico Consultor 
-353 Consultor Gestión de Tráfico II Consultor II 
-354 Consultor Gestión del Conoc e Inv II GGS Consultor II 
-355 Consultor Gestión del Conoc e Inves GGS Consultor 
-356 Consultor Gestión Interinst. de Seg. Consultor 
-357 Consultor Gestión Operativa GGTO Consultor 
-358 Consultor Gestión y Articulación Regiona Consultor 
-359 Consultor Gestión y Cntrol. Adm. GGTO Consultor 
-360 Consultor Gestión y Cntrol. Adm. II Consultor II 
-
-## PÁGINA 165
-
- 
-165  
-361 Consultor Gestión y Cntrol. Adm. II GGTO Consultor II 
-362 Consultor Gestión y Control Consultor 
-363 Consultor Gestion y Control Adm Consultor 
-364 Consultor Gestión y Control Admón Consultor 
-365 Consultor Gestión y Control Admón II Consultor II 
-366 Consultor Gestión y Control Admón. Consultor 
-367 Consultor Gestores en Línea II Consultor II 
-368 Consultor Ing y Construc Infra TI GGTO Consultor 
-369 Consultor Ing. y Construc Infra TI Consultor 
-370 Consultor Ing. y Construc. Redes GGTO Consultor 
-371 Consultor Ing.Const.SolucTVMultimedia Consultor 
-372 Consultor Ingeniería Monitoreo y Ctrol Consultor 
-373 Consultor Ingeniería y Contrucción Redes Consultor 
-374 Consultor Int. Ctro. Aten. Pers. Consultor 
-375 Consultor Int. Ctro. Aten. Pers. Foráneo Consultor 
-376 Consultor Integral de Gestión Hum.Reg Consultor 
-377 Consultor Integridad Calidad Dat II GGS Consultor II 
-378 Consultor Integridad Calidad Datos GGS Consultor 
-379 Consultor Intelig Competitiva Merc Corp Consultor 
-380 Consultor Inteligencia de Negocio GGS Consultor 
-381 Consultor Inteligencia de Negocio II GGS Consultor II 
-382 Consultor Interoperabilidad GGS Consultor 
-383 Consultor Interoperabilidad II GGS Consultor II 
-384 Consultor Invest Merc Nvos Neg Merc Corp Consultor 
-385 Consultor Invest.Informática Forense II Consultor II 
-386 Consultor Investigac.Informática Forense Consultor 
-387 Consultor Investigaciones Consultor 
-388 Consultor Investigaciones II Consultor II 
-389 Consultor Medios Electrónicos Consultor 
-390 Consultor Mercadeo Emp e Inst Priv Consultor 
-391 Consultor Mét Cuant Bas de Dat Merc Corp Consultor 
-392 Consultor Mtto Preventivo y Correctivo Consultor 
-393 Consultor Normas, Análisis y Diseño Consultor 
-394 Consultor Ofic. Proyec. Estratég. II OPE Consultor II 
-395 Consultor Ofic. Proyec. Estratégicos OPE Consultor 
-396 Consultor Oficina de Proyectos Consultor 
-397 Consultor Ope Rede Especializada Consultor 
-398 Consultor Ope Rede Especializada II Consultor II 
-399 Consultor Ope TI Distribuidas Consultor 
-400 Consultor Ope TI Distribuidas II Consultor II 
-401 Consultor Oper.Téc. Serv. Oper Telec Consultor 
-402 Consultor Operac. de Medios Merc Corp Consultor 
-
-## PÁGINA 166
-
- 
-166  
-403 Consultor Operac. TI Centralizada GGS Consultor 
-404 Consultor Operac. TI Centralizada II GGS Consultor II 
-405 Consultor Operac. TIC GGS Consultor 
-406 Consultor Operac. TIC II GGS Consultor II 
-407 Consultor Operaciones Centralizadas II Consultor II 
-408 Consultor Operaciones TI Consultor 
-409 Consultor para el Desarrollo Comunal Consultor 
-410 Consultor Planif y Ctrol Infraestruct Consultor 
-411 Consultor Planif. Adm. y Control Gestión Consultor 
-412 Consultor Planif. Control de Proyectos Consultor 
-413 Consultor Planif. Ctrol. Seguimiento II Consultor II 
-414 Consultor Planif. Estratégica Ope. Consultor 
-415 Consultor Planif. Estratégica Ope. II Consultor II 
-416 Consultor Planif. Logística de Mat. Consultor 
-417 Consultor Planif. Medios Merc Corp Consultor 
-418 Consultor Planif. Presp y Ctrol Gestión Consultor 
-419 Consultor Planif. Serv Oper Telec Consultor 
-420 Consultor Planif. Serv. Cont. Inst Priv Consultor 
-421 Consultor Planif. y Control Gestión Seg. Consultor 
-422 Consultor Planif.Presp y Ctrol GestiónII Consultor II 
-423 Consultor Planific.Estratégica y Operat. Consultor 
-424 Consultor Planificación Arquitectura II Consultor II 
-425 Consultor Planificación de Formación Consultor 
-426 Consultor Planificación de Infr. TI Consultor 
-427 Consultor Planificación de Infr. TI GGTO Consultor 
-428 Consultor Planificación de Redes GGTO Consultor 
-429 Consultor Planificación Inst Priv Consultor 
-430 Consultor Planificación y Arquitectura Consultor 
-431 Consultor Precios Tarifas Inst. Públicas Consultor 
-432 Consultor Prev. y Ctrl. LCFT Consultor 
-433 Consultor Preventa Operac TI II GGS Consultor II 
-434 Consultor Preventa Operaciones TI II GGS Consultor II 
-435 Consultor Proceso Medición SeguimientoII Consultor II 
-436 Consultor Procesos, Medición Seguimiento Consultor 
-437 Consultor Produc Serv y Soluc. Merc Mas Consultor 
-438 Consultor Progr. Contenidos Merc Corp Consultor 
-439 Consultor Promoción Institucional Consultor 
-440 Consultor Provisión Serv Redes Telecom Consultor 
-441 Consultor Provisión Serv Redes TelecomII Consultor II 
-442 Consultor Proyect de Adec y Uso de Es Consultor 
-443 Consultor Public e Imag Marca Merc Corp Consultor 
-444 Consultor Recaudación TI II GGS Consultor II 
-
-## PÁGINA 167
-
- 
-167  
-445 Consultor Regional de Insumos Consultor 
-446 Consultor Registro de Proveedores Consultor 
-447 Consultor Riesgos y Seguros Consultor 
-448 Consultor Sala Situacional Consultor 
-449 Consultor Sala Situacional II Consultor II 
-450 Consultor Seg Portales y Escrit. GGS Consultor 
-451 Consultor Seg Portales y Escrit. II GGS Consultor II 
-452 Consultor Seg. de la Operación y Serv II Consultor II 
-453 Consultor Seg. de la Operación y Serv. Consultor 
-454 Consultor Seg. Ind. Hig.Oc. y Amb.II Consultor II 
-455 Consultor Seg. Indust. Hig. Oc. y Amb. Consultor 
-456 Consultor Seguim. Operacional de Flota Consultor 
-457 Consultor Seguim.Control Gest.TI GGS Consultor 
-458 Consultor Seguim.Control Gest.TI II GGS Consultor II 
-459 Consultor Seguimiento Admt Financiero Consultor 
-460 Consultor Seguimiento Admt Financiero II Consultor II 
-461 Consultor Seguimiento Ctrol Gestión Consultor 
-462 Consultor Seguimiento Ctrol Inversión Consultor 
-463 Consultor Seguimiento y Control Gasto Consultor 
-464 Consultor Seguridad Física Consultor 
-465 Consultor Seguridad Física II Consultor II 
-466 Consultor Seguridad Ind. Hig. y Amb. Consultor 
-467 Consultor Seguridad Ind. Hig. y Amb. II Consultor II 
-468 Consultor Seguridad Tecnológica Consultor 
-469 Consultor Seguridad Tecnológica II Consultor II 
-470 Consultor Señal. Sincr. NGN Voz Inter II Consultor II 
-471 Consultor Serv Roaming Inter Oper Telec Consultor 
-472 Consultor Serv Soluc Operativas II Consultor II 
-473 Consultor Serv. y Soluc Operativas Consultor 
-474 Consultor Servicio de Farmacia Consultor 
-475 Consultor Servicio de Farmacia II Consultor II 
-476 Consultor Servicios de Datos Oper Telec Consultor 
-477 Consultor Servicios Ing.Construcc.Redes Consultor 
-478 Consultor Servicios Telecomunic. Exentas Consultor 
-479 Consultor Servicios Vtas Inst Priv Consultor 
-480 Consultor Sop. Redes Nueva Generación Consultor 
-481 Consultor Sop. Redes Nueva Generación II Consultor II 
-482 Consultor Sopor Técn Amb Pruebas GGS Consultor 
-483 Consultor Sopor Técn Amb Pruebas II GGS Consultor II 
-484 Consultor Soporte a las Redes Consultor 
-485 Consultor Soporte Administrativo  II Consultor II 
-486 Consultor Soporte de las Redes Consultor 
-
-## PÁGINA 168
-
- 
-168  
-487 Consultor Soporte de las Redes II Consultor II 
-488 Consultor Soporte de Proyectos Consultor 
-489 Consultor Soporte de Proyectos Merc Mas Consultor 
-490 Consultor Transacciones Financ GGS Consultor 
-491 Consultor Transacciones Financ II GGS Consultor II 
-492 Consultor TV Radios Serv Especiales Consultor 
-493 Consultor Usuarios Inter. Oper Telec Consultor 
-494 Consultor Ventas Hogares Merc Mas Consultor 
-495 Consultorde Movim y Desarrollo del THuII Consultor II 
-496 Diseñador Gráfico Diseñador 
-497 Ejecutivo de Telec Públicas Merc Mas Ejecutivo 
-498 Entrenante Entrenante 
-499 Esp. Int. Ctro. Aten. Pers. Foráneo Especialista 
-500 Espec Prov Gest Serv Última Milla GGTO Especialista 
-501 Espec. Des. Prod. e Intelig. Oper Telec Especialista 
-502 Especialista  Flota Región Especialista 
-503 Especialista  Gestión y Control Adm Especialista 
-504 Especialista Adm Ctrol Canales Inst Priv Especialista 
-505 Especialista Administración de Contratos Especialista 
-506 Especialista Administración de Personal Especialista 
-507 Especialista Administración Formación Especialista 
-508 Especialista Análisis y Seg. Estratégico Especialista 
-509 Especialista Apoyo Téc. Oper Merc Mas Especialista 
-510 Especialista Aprovisionamiento Merc Mas Especialista 
-511 Especialista Aseg. Calidad Ingr Inst Púb Especialista 
-512 Especialista Asegur. de Calidad Merc Mas Especialista 
-513 Especialista Aseguram Calidad e Ingresos Especialista 
-514 Especialista Aseguramiento de la Calidad Especialista 
-515 Especialista Asuntos Corporativos Especialista 
-516 Especialista Atenc Sopt 2do Niv Merc Mas Especialista 
-517 Especialista Atención al Personal y Jub. Especialista 
-518 Especialista Atención Comercial Merc Mas Especialista 
-519 Especialista Atención Usuario Formación Especialista 
-520 Especialista Cal. Vida Part. Trab. Vol. Especialista 
-521 Especialista Catastro Infor. Red Acceso Especialista 
-522 Especialista Centro Ctrol Telef Púb GGTO Especialista 
-523 Especialista Centro de Soporte Integral Especialista 
-524 Especialista Cert. de Procesos Seguridad Especialista 
-525 Especialista Compensación y Beneficios Especialista 
-526 Especialista Comunic y Public Inst Priv Especialista 
-527 Especialista Contrat Gestión Pago Serv.S Especialista 
-528 Especialista Control de Seguridad Especialista 
-
-## PÁGINA 169
-
- 
-169  
-529 Especialista Créd y Cobranzas Oper Telec Especialista 
-530 Especialista Ctrol Ad. y Social Merc Mas Especialista 
-531 Especialista Ctrol de Gestión Inst Púb Especialista 
-532 Especialista Ctrol y Gestión Oper Telec Especialista 
-533 Especialista Cuerpo Combatiente Especialista 
-534 Especialista de Almacén y Suministro Especialista 
-535 Especialista de Apoyo y Traslado Especialista 
-536 Especialista de Atención al Usuario Especialista 
-537 Especialista de Audiovisuales Especialista 
-538 Especialista de Bienes Especialista 
-539 Especialista de Calidad Especialista 
-540 Especialista de Canales Merc Mas Especialista 
-541 Especialista de Capt.y Sel. Talento Hum Especialista 
-542 Especialista de Certif.de Proc.Seguridad Especialista 
-543 Especialista de Comunicaciones Especialista 
-544 Especialista de Conciliación Oper Telec Especialista 
-545 Especialista de Construcción Especialista 
-546 Especialista de Contabilidad Especialista 
-547 Especialista de Contenido Digital Especialista 
-548 Especialista de Control de Archivo Especialista 
-549 Especialista de Costos Especialista 
-550 Especialista de Desarrollo del Talento H Especialista 
-551 Especialista de Energía y Climatización Especialista 
-552 Especialista de Eventos Especialista 
-553 Especialista de Filiales Oper Telec Especialista 
-554 Especialista de Flota Región Especialista 
-555 Especialista de Gestión Administrativa Especialista 
-556 Especialista de Gestión Humana Especialista 
-557 Especialista de Gestión Interna Especialista 
-558 Especialista de Gestión y Control Especialista 
-559 Especialista de Importaciones Especialista 
-560 Especialista de Infraestructura Especialista 
-561 Especialista de Ing. de Proyectos y Cons Especialista 
-562 Especialista de Ingeniería y Proyectos Especialista 
-563 Especialista de Ingreso del Talento Hum Especialista 
-564 Especialista de Logística de Formación Especialista 
-565 Especialista de Materiales Especialista 
-566 Especialista de Materiales y Equipos Especialista 
-567 Especialista de Mediación Especialista 
-568 Especialista de Mercadeo Especialista 
-569 Especialista de Mercadeo Merc Mas Especialista 
-570 Especialista de Métodos Cuantitativos Especialista 
-
-## PÁGINA 170
-
- 
-170  
-571 Especialista de Movim y Desarrollo del T Especialista 
-572 Especialista de Nómina Especialista 
-573 Especialista de Operación Mantenimiento Especialista 
-574 Especialista de Operación Satelital Especialista 
-575 Especialista de Operaciones TI Especialista 
-576 Especialista de Organización y Procesos Especialista 
-577 Especialista de Planif y Formul. Ppto. Especialista 
-578 Especialista de Planif. Control Especialista 
-579 Especialista de Planif. y Ppto Inst Púb Especialista 
-580 Especialista de Planif. y Ppto Merc Mas Especialista 
-581 Especialista de Planificación Especialista 
-582 Especialista de Planificación Inst Priv Especialista 
-583 Especialista de Planificacion y Arquitec Especialista 
-584 Especialista de Planificación y Control Especialista 
-585 Especialista de Precios Justos Especialista 
-586 Especialista de Procura Especialista 
-587 Especialista de Productos Inst Priv Especialista 
-588 Especialista de Proyectos Especialista 
-589 Especialista de Recaudación Especialista 
-590 Especialista de Relaciones con la Com Especialista 
-591 Especialista de Seguimiento a la Gestión Especialista 
-592 Especialista de Seguimiento y Control Especialista 
-593 Especialista de Seguridad Ind.Hig.yAmb Especialista 
-594 Especialista de Serv al Cliente Inst Púb Especialista 
-595 Especialista de Servicios de Salud Especialista 
-596 Especialista de Servicios Especiales Especialista 
-597 Especialista de Servicios Internos Especialista 
-598 Especialista de Servicios Merc Mas Especialista 
-599 Especialista de Servicios Voz Oper Telec Especialista 
-600 Especialista de Telecomunicaciones Especialista 
-601 Especialista de Telecomunicaciones GGTO Especialista 
-602 Especialista de Telefonía Privada Especialista 
-603 Especialista de Tesorería Especialista 
-604 Especialista de Usuarios Nac. Oper Telec Especialista 
-605 Especialista Desemp Oper Laboral GGTO Especialista 
-606 Especialista DesempOperativo LaboralGGTO Especialista 
-607 Especialista Diseño Prod.Elec. Inst Priv Especialista 
-608 Especialista Enlaces Satelitales Especialista 
-609 Especialista Entren. Comercial Merc Mas Especialista 
-610 Especialista Facturación de Operadores Especialista 
-611 Especialista Flota Región Especialista 
-612 Especialista Gest Adm. Serv Mas Merc Mas Especialista 
-
-## PÁGINA 171
-
- 
-171  
-613 Especialista Gest Atenc Usuario Especialista 
-614 Especialista Gest Atenc Usuario Merc Mas Especialista 
-615 Especialista Gestión Administrativa Especialista 
-616 Especialista Gestión Calidad Proce GGTO Especialista 
-617 Especialista Gestión de Infor. Merc Mas Especialista 
-618 Especialista Gestión de Servicios TV Especialista 
-619 Especialista Gestión de Tráfico Especialista 
-620 Especialista Gestión Interinst. de Seg. Especialista 
-621 Especialista Gestión Operativa Especialista 
-622 Especialista Gestión Operativa GGTO Especialista 
-623 Especialista Gestión y Cntrol. Adm. GGTO Especialista 
-624 Especialista Gestión y Control Adm. Especialista 
-625 Especialista Ing. y Construc. Redes GGTO Especialista 
-626 Especialista Ing. y Construcción Redes Especialista 
-627 Especialista Ing.Const.SolucTVMultimedia Especialista 
-628 Especialista Ingeniería Monitoreo yCtrol Especialista 
-629 Especialista Integral de Gestión Hum.Reg Especialista 
-630 Especialista Integral de Gestión Humana Especialista 
-631 Especialista Internacional Especialista 
-632 Especialista Investig.Informática Foren. Especialista 
-633 Especialista Investigaciones Especialista 
-634 Especialista Medios Electrónicos Especialista 
-635 Especialista Mercadeo Emp e Inst Priv Especialista 
-636 Especialista Mtto Prevent. y Correctivo Especialista 
-637 Especialista Normas, Análisis y Diseño Especialista 
-638 Especialista Oficina de Proyectos Especialista 
-639 Especialista Oper Telecom Inter Merc Mas Especialista 
-640 Especialista Oper Última Milla Especialista 
-641 Especialista Oper Última Milla GGTO Especialista 
-642 Especialista Oper.Téc. Serv. Oper Telec Especialista 
-643 Especialista Operac y Mantto de Red Especialista 
-644 Especialista Operac y Mantto de Red GGTO Especialista 
-645 Especialista Operaciones de Redes Especialista 
-646 Especialista Operaciones TI Especialista 
-647 Especialista Pagos a Proveedores Especialista 
-648 Especialista Pase a Producción GGTO Especialista 
-649 Especialista Planif y Ctrol Infraestruct Especialista 
-650 Especialista Planif. Adm.Control Gestión Especialista 
-651 Especialista Planif. Ctrol de Proyectos Especialista 
-652 Especialista Planif. Logística de Mat. Especialista 
-653 Especialista Planif. Presp y Ctrol Gest. Especialista 
-654 Especialista Planif. Serv Oper Telec Especialista 
-
-## PÁGINA 172
-
- 
-172  
-655 Especialista Planif. y Control Gest.Seg. Especialista 
-656 Especialista Planificación Arquitectura Especialista 
-657 Especialista Prev. y Ctrl. LCFT Especialista 
-658 Especialista Prod Serv y Sol Merc Masivo Especialista 
-659 Especialista Produc Serv y Sol Merc Mas Especialista 
-660 Especialista Promoción Institucional Especialista 
-661 Especialista Provisión Redes Datos Especialista 
-662 Especialista Provisión Redes Datos GGTO Especialista 
-663 Especialista Provisión Ser Redes Telecom Especialista 
-664 Especialista Proy Aprovisionam Merc Mas Especialista 
-665 Especialista Proyect de Adec y Uso de Es Especialista 
-666 Especialista Red Inteligente Especialista 
-667 Especialista Registro de Proveedores Especialista 
-668 Especialista Relaciones Institucionales Especialista 
-669 Especialista Riesg. y Cobranzas Merc Mas Especialista 
-670 Especialista Riesgos y Seguro Especialista 
-671 Especialista Riesgos y Seguros Especialista 
-672 Especialista Sala Situacional Especialista 
-673 Especialista Seg. Indust. Hig. y Amb Especialista 
-674 Especialista Seg. Indust. Hig.Oc. y Amb. Especialista 
-675 Especialista Seguim. Operacional Flota Especialista 
-676 Especialista Seguimiento Ctrol Gestión Especialista 
-677 Especialista Seguimiento Ctrol Inversión Especialista 
-678 Especialista Seguimiento y Control Gasto Especialista 
-679 Especialista Seguridad de la Oper. y Ser Especialista 
-680 Especialista Seguridad Física Especialista 
-681 Especialista Seguridad Tecnológica Especialista 
-682 Especialista Serv. y Soluc Operativas Especialista 
-683 Especialista Servi Soluciones Opera Especialista 
-684 Especialista Servic. Ing.Construcc.Redes Especialista 
-685 Especialista Servicios de Turno Merc Mas Especialista 
-686 Especialista Servicios Electrónicos Especialista 
-687 Especialista Servicios Especiales Especialista 
-688 Especialista Sistemas Información GGTO Especialista 
-689 Especialista Soporte a las Redes GGTO Especialista 
-690 Especialista Soporte de Proy. Merc Mas Especialista 
-691 Especialista Soporte Tecnológico de Form Especialista 
-692 Especialista Telecom. Avanzada GGTO Especialista 
-693 Especialista TV Radios Serv Espec Especialista 
-694 Especialista Usuarios Inter. Oper Telec Especialista 
-695 Especilista Compensacion y Beneficio Especialista 
-696 Ingeniero de Soluciones Ingeniero 
-
-## PÁGINA 173
-
- 
-173  
-697 Ingeniero de Ventas Inst Púb Ingeniero 
-698 Inspector de Infraestructura Inspector 
-699 Instructor Instructor 
-700 Mensajero Motorizado Mensajero 
-701 Operador de Servicios de Información Operador 
-702 Operador de Servicios Internos Operador 
-703 Operador Tráfico Larga Distancia Operador 
-704 Promotor Comunitario I Promotor I 
-705 Promotor Comunitario II Promotor II 
-706 Promotor Comunitario III Promotor III 
-707 Representante de Servicios al Cliente I Representante I 
-708 Representante de Servicios al Cliente II Representante II 
-709 Representante de Servicios al ClienteIII Representante III 
-710 Secretario Administrativo I Secretario I 
-711 Secretario Administrativo II Secretario II 
-712 Técnico Automotriz Técnico 
-713 Técnico Automotriz Especializado Técnico 
-714 Técnico Automotriz II Técnico 
-715 Técnico Avanzado en Conmutación Técnico 
-716 Técnico Avanzado en Energía Técnico 
-717 Técnico Avanzado en Transmisión Técnico 
-718 Técnico Avanzado Red de Acceso Técnico 
-719 Técnico de Servicios Electrónicos Técnico 
-720 Técnico en Sistemas Telecomunicaciones Técnico 
-721 Técnico en Telecomunicaciones I Técnico 
-722 Técnico en Telecomunicaciones II Técnico 
-723 Técnico en Telecomunicaciones III Técnico 
-724 Técnico en Telecomunicaciones IV Técnico 
-725 Técnico Especialista Técnico 
-726 Técnico Especialista de Infraestructura Técnico 
-727 Técnico Especialista de Telecom Técnico 
-728 Técnico Especialista de Telecom GGTO Técnico 
-729 Técnico Especialista Telef. Pública GGTO Técnico 
-730 Técnico Integral de Redes I Técnico 
-731 Técnico Integral de Redes I GGTO Técnico 
-732 Técnico Integral de Redes II Técnico 
-733 Técnico Integral de Redes II GGTO Técnico 
-734 Técnico Integral de Redes III Técnico 
-735 Técnico Integral de Redes III GGTO Técnico 
-736 Técnico Integral de Redes IV Técnico 
-737 Técnico Integral de Redes IV GGTO Técnico 
-738 Técnico Integral en Telefonía Compartida Técnico 
-
-## PÁGINA 174
-
- 
-174  
-739 Técnico Integral Redes II GGTO Técnico 
-740 Técnico Telecomunicaciones Conmutación Técnico 
-741 Técnico Telecomunicaciones Red de Acceso Técnico 
-742 Técnico Telecomunicaciones Transmisión Técnico 
- 
- 
-
-## PÁGINA 175
-
- 
-175  
 ANEXO “B” 
 ESQUEMA DE REMUNERACIÓN POR PRODUCTIVIDAD 
  
@@ -12773,160 +12627,38 @@ DESEMPEÑADA POR EL TRABAJADOR
 que se reflejan en el siguiente cuadro intitulado “EQUIPOS DE 
 PROTECCION PERSONAL POR ACTIVIDAD”, recibirá los equipos de  
 protección que se indican al lado de cada tipo de actividad, cuando la 
-naturaleza de la labor a realizar así lo exija. Equipos de protección personal 
-por actividad 
- 
- 
-Actividades 
-Trabajos  
-en  
-redes 
-subterráne
-as 
-Trabajos  
-en redes 
-aéreas 
-Trabajos 
-en 
-estructuras 
-de soporte 
-de antenas 
-Trabajos 
-en redes 
-energiza
-das 
-Trabajos 
-en 
-almacen
-es 
-Trabajos 
-en talleres 
-de 
-reparación 
-Trabajos 
-de 
-supervisió
-n 
-/inspección 
-de 
-infraestruct
-ura 
-Trabajos 
-en centros 
-de datos y 
-equipos 
-Trabaj
-o en 
-zonas 
-foráne
-as 
-EPP / IS 
-Casco de 
-Seg. Con 
-barboquej
-o 
-X X  X X  X   
-Anteojos 
-cubre 
-lentes 
-contra 
-polvo e 
-impacto 
-X X  X X X X   
+naturaleza de la labor a realizar así lo exija. 
+EQUIPOS DE PROTECCION PERSONAL POR ACTIVIDAD
 
-## PÁGINA 316
++-------------------------------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+
+| EPP / Seguridad Industrial          | Subt.    | Aérea    | Anten.   | Energiz. | Almac.   | Taller   | Superv.  | C.Datos  | Foránea  |
++=====================================+==========+==========+==========+==========+==========+==========+==========+==========+==========+
+| Casco de Seg. con barboquejo        | X        | X        |          | X        | X        |          | X        |          |          |
+| Anteojos cubre lentes polvo/impacto | X        | X        |          | X        | X        | X        | X        |          |          |
+| Guantes de Seg. cuero/carnaza       | X        | X        |          | X        | X        | X        |          |          |          |
+| Calzado de Seg. tipo brodekin       | X        | X        |          | X*E      | X        | X        | X        |          |          |
+| Respirador contra polvo             | X        |          | X*A      | X        | X        | X        | X        |          | X*A      |
+| Impermeable (en caso de lluvia)     | X        | X        |          |          |          |          | X        |          | X        |
+| Chaleco de Seg. (tráfico)           | X        | X        |          |          | X        |          | X        |          |          |
+| Botas plástico caña alta (hule)     |          | X        |          |          |          |          | X        |          | X*A      |
+| Kit protección contra caídas        |          | X*C      | X*B      |          |          |          |          |          |          |
+| Guantes dieléctricos                |          | X*A      |          | X*A      |          |          |          |          |          |
+| Protector auditivo (copa)           |          |          |          | X*D      | X        |          |          |          |          |
+| Chaqueta contra el frío             |          | X        | X        | X        |          |          | X        | X        | X        |
+| Delantal protector salpicaduras     |          |          |          | X*F      |          |          |          |          |          |
+| Botas de cuero caña alta            |          |          |          |          |          |          | X        |          | X        |
++-------------------------------------+----------+----------+----------+----------+----------+----------+----------+----------+----------+
 
- 
-316 
- 
-Guantes 
-de Seg. de 
-cuero o 
-carnaza 
-X X  X X X    
-Calzado 
-de Seg. 
-tipo 
-brodekin 
-X X  X - E X X X   
-Respirado
-r contra 
-partículas 
-de polvo 
-X  X - A X X X X  X - A 
-Impermea
-ble (en 
-caso de 
-lluvia) 
-X X     X  X 
-Chaleco 
-de Seg. 
-(tráfico) 
-X X   X  X   
-Botas de 
-plástico 
-caña alta 
-(hule) 
- 
-X      X  X - A 
-Kit de 
-protección 
-contra 
-caídas 
- X - C X - B       
-Guantes 
-dieléctrico
-s 
- X - A  X - A      
-Protector 
-auditivo 
-(Copa) 
-   X - D X     
-Chaqueta 
-contra el 
-frío 
- X X X   X X X 
-Delantal 
-protector 
-de 
-salpicadur
-as 
-químicas 
-   X -A-F      
-Botas de 
-cuero 
-caña alta 
-      X  X 
- 
- 
-Leyenda:  
-A) A los trabajadores que por la naturaleza de la labor así lo requieran.  
- 
-B) Componentes del Kit de protección contra caídas: Arnés Integral, elemento 
-de amarre o sujeción (Grillon), descendedor  asegurador, casco sin visera para 
+Leyenda de marcas:
+  X    = Aplica según actividad
+  X*A  = Solo si la naturaleza de la labor lo requiere
+  X*B  = Kit para trabajo en postes (arnés clase III, eslinga posicionamiento, etc.)
+  X*C  = Kit para trabajo en torres (arnés integral, Grillon, descendedor, etc.)
+  X*D  = Operaciones en sala de motores
+  X*E  = Con certificación dieléctrica >= 20 Kv
+  X*F  = Operaciones en sala de baterías
 
-## PÁGINA 317
 
- 
-317 
- 
-torreros, mosquetones con bisel de seguridad, bolso de transporte, mosquetón 
-simple, portaherramientas, absorbedor de energía, anilla de cintas, linterna tipo 
-cintillo, lentes de protección solar, guantes para trabajos en torres, calzado 
-para trabajos en torres.  
- 
-C) Componentes del Kit de protección contra caídas para trabajos en postes: 
-Arnés corporal clase III, eslinga de posicionamiento (2 piezas), acolchado para 
-cinturón, cinturón de seguridad (opcional), cinta de amarre al poste, eslinga de 
-amortiguación contra caídas.  
- 
-D) Operaciones en sala de motores.  
- 
-E) Con certificación de resistencia dieléctrica, igual o mayor a 20Kv.  
- 
-F) Operaciones en sala de baterías. 
- 
- 
 2. En aquellas unidades donde se realicen trabajos de esmerilado y de 
 soldadura se deberá dotar de equipos de protección personal a los 
 trabajadores que de acuerdo al cargo realicen dichas actividades, de la 

@@ -18,8 +18,8 @@ export const ClausulaModal = ({ clausula, onClose, searchQuery = '' }: ClausulaM
       return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     };
 
-    // Crea un regex que permite que las vocales coincidan con o sin acento
-    const createAccentInsensitiveRegex = (term: string) => {
+    // Crea la cadena regex para un término individual insensible a acentos
+    const getAccentInsensitivePattern = (term: string) => {
       const accentMap: Record<string, string> = {
         'a': '[aáAÁ]', 'e': '[eéEÉ]', 'i': '[iíIÍ]', 'o': '[oóOÓ]', 'u': '[uúüUÚÜ]', 'n': '[nñNÑ]',
         'A': '[aáAÁ]', 'E': '[eéEÉ]', 'I': '[iíIÍ]', 'O': '[oóOÓ]', 'U': '[uúüUÚÜ]', 'N': '[nñNÑ]'
@@ -34,10 +34,20 @@ export const ClausulaModal = ({ clausula, onClose, searchQuery = '' }: ClausulaM
           regexStr += escapeRegExp(char);
         }
       }
-      return new RegExp(`(${regexStr})`, 'gi');
+      return regexStr;
     };
 
-    const regex = createAccentInsensitiveRegex(search);
+    // Si tiene '&', separamos y hacemos un OR entre los términos
+    const terms = search.includes('&')
+      ? search.split('&').map(t => t.trim()).filter(Boolean)
+      : [search.trim()];
+
+    if (terms.length === 0) return text;
+
+    // Crear un patrón único combinando todos los términos con '|'
+    const combinedPattern = terms.map(t => getAccentInsensitivePattern(t)).join('|');
+    const regex = new RegExp(`(${combinedPattern})`, 'gi');
+    
     const parts = text.split(regex);
     
     return parts.map((part, i) =>
@@ -62,7 +72,9 @@ export const ClausulaModal = ({ clausula, onClose, searchQuery = '' }: ClausulaM
       const trimmed = block.trim();
       // Si el bloque entero está en mayúsculas, lo consideramos un subtítulo menor
       const isSubtitle = trimmed === trimmed.toUpperCase() && /[A-ZÁÉÍÓÚÑ]/.test(trimmed) && trimmed.length < 150;
-      return { text: trimmed, isHeader: isSubtitle };
+      // Detectamos si es una tabla ASCII
+      const isTable = trimmed.startsWith('|') || trimmed.startsWith('+') || (trimmed.split('\n')[0] || '').includes('|');
+      return { text: trimmed, isHeader: isSubtitle, isTable: isTable };
     }).filter(p => p.text.length > 0);
   };
 
@@ -110,8 +122,15 @@ export const ClausulaModal = ({ clausula, onClose, searchQuery = '' }: ClausulaM
             Página Ref: {clausula.pagina}
           </div>
           <div className="mt-2 text-justify">
-            {paragraphs.map((para, idx) => (
-              para.isHeader ? (
+            {paragraphs.map((para, idx) => {
+              if (para.isTable) {
+                return (
+                  <div key={idx} className="my-6 overflow-x-auto border border-neutral-200 bg-neutral-50 p-4 rounded-xl shadow-inner font-mono text-[9px] sm:text-[11px] md:text-xs text-neutral-800 leading-normal whitespace-pre text-left">
+                    {highlightText(para.text, searchQuery)}
+                  </div>
+                );
+              }
+              return para.isHeader ? (
                 <strong key={idx} className="block mt-6 mb-2 text-emerald-900 text-lg">
                   {highlightText(para.text, searchQuery)}
                 </strong>
@@ -119,8 +138,8 @@ export const ClausulaModal = ({ clausula, onClose, searchQuery = '' }: ClausulaM
                 <p key={idx} className="mb-4 last:mb-0">
                   {highlightText(para.text, searchQuery)}
                 </p>
-              )
-            ))}
+              );
+            })}
           </div>
         </div>
         

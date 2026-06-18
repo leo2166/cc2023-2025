@@ -124,6 +124,14 @@ def reconstruct_paragraphs(lines: list[str]) -> str:
             result_parts.append("")  # blank line = paragraph break
             continue
 
+        # Tabla (si empieza por | o +, o tiene al menos dos | en la línea)
+        if line.startswith('|') or line.startswith('+') or line.count('|') >= 2:
+            if current:
+                result_parts.append(current)
+                current = ""
+            result_parts.append(line)
+            continue
+
         # Subtítulo: capítulos, artículos, secciones o parágrafos
         is_subtitle = bool(re.match(r'^(ART[IÍ]CULO|CAP[IÍ]TULO|SECCI[OÓ]N|PAR[AÁ]GRAFO|ANEXO)\b', line, re.IGNORECASE))
 

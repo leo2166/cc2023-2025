@@ -16,11 +16,42 @@ interface ClausulaItemProps {
 }
 
 export const ClausulaItem = ({ clausula, searchQuery, onSelect }: ClausulaItemProps) => {
-  // Función para resaltar la búsqueda en el título
   const highlightText = (text: string, search: string) => {
     if (!search.trim()) return text;
-    const regex = new RegExp(`(${search.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&')})`, 'gi');
+    
+    const escapeRegExp = (string: string) => {
+      return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    };
+
+    const getAccentInsensitivePattern = (term: string) => {
+      const accentMap: Record<string, string> = {
+        'a': '[aáAÁ]', 'e': '[eéEÉ]', 'i': '[iíIÍ]', 'o': '[oóOÓ]', 'u': '[uúüUÚÜ]', 'n': '[nñNÑ]',
+        'A': '[aáAÁ]', 'E': '[eéEÉ]', 'I': '[iíIÍ]', 'O': '[oóOÓ]', 'U': '[uúüUÚÜ]', 'N': '[nñNÑ]'
+      };
+      
+      const normalizedTerm = term.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+      let regexStr = '';
+      for (const char of normalizedTerm) {
+        if (accentMap[char]) {
+          regexStr += accentMap[char];
+        } else {
+          regexStr += escapeRegExp(char);
+        }
+      }
+      return regexStr;
+    };
+
+    const terms = search.includes('&')
+      ? search.split('&').map(t => t.trim()).filter(Boolean)
+      : [search.trim()];
+
+    if (terms.length === 0) return text;
+
+    const combinedPattern = terms.map(t => getAccentInsensitivePattern(t)).join('|');
+    const regex = new RegExp(`(${combinedPattern})`, 'gi');
+    
     const parts = text.split(regex);
+    
     return parts.map((part, i) =>
       regex.test(part) ? (
         <mark key={i} className="bg-emerald-500/40 text-emerald-100 rounded px-0.5">

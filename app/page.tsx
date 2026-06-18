@@ -75,18 +75,24 @@ export default function Dashboard() {
     const rawQuery = searchQuery.toLowerCase().trim();
     if (!rawQuery) return [];
 
-    const queryTerms = removeAccents(rawQuery).split(/\s+/).filter(Boolean);
+    const normalizedQuery = removeAccents(rawQuery);
+
+    // Si la consulta contiene '&', separamos por '&' para indicar condicional AND.
+    // Si no contiene '&', tratamos la consulta completa como una sola frase exacta de búsqueda.
+    const searchPhrases = normalizedQuery.includes('&')
+      ? normalizedQuery.split('&').map(p => p.trim()).filter(Boolean)
+      : [normalizedQuery];
 
     let results: Clausula[] = [];
     (convencionData.modulos as any[]).forEach((modulo: any) => {
       const matches = (modulo.clausulas as any[]).filter((clausula: any) => {
-        // Combinamos todo lo que queremos que sea buscable en una sola cadena
+        // Formamos un searchPool que contiene también el número de página y palabras clave asociadas
         const searchPool = removeAccents(
-          `clausula ${clausula.numero || ''} anexo ${clausula.titulo || ''} ${clausula.contenido || ''}`
+          `clausula ${clausula.numero || ''} anexo ${clausula.titulo || ''} pagina ${clausula.pagina || ''} pag ${clausula.pagina || ''} pág ${clausula.pagina || ''} ${clausula.contenido || ''}`
         ).toLowerCase();
         
-        // Verificamos que TODOS los términos de la búsqueda estén en el searchPool
-        return queryTerms.every(term => searchPool.includes(term));
+        // Cada frase de búsqueda debe ser encontrada exactamente en el searchPool
+        return searchPhrases.every(phrase => searchPool.includes(phrase));
       });
       
       const matchesWithModule = matches.map((m: any) => ({ ...m, moduloId: modulo.id, moduloTitulo: modulo.titulo }));
@@ -151,7 +157,7 @@ export default function Dashboard() {
             Convención Colectiva
           </h1>
           <p className="text-neutral-400 font-medium tracking-widest mt-2 uppercase text-sm md:text-base">
-            Período de Consulta 2023 – 2025
+            Período 2023 – 2025
           </p>
         </header>
 
